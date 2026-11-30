@@ -909,7 +909,7 @@
     }
 
     /* =========================================================================
-       8. SUB-PAGES: RESEARCH, PHOTOGRAPHY
+       8. SUB-PAGES: RESEARCH, GALLERY
        ========================================================================= */
     .page-title {
       margin: 0 0 12px;
@@ -1363,12 +1363,12 @@
             </p>
 
             <p class="stagger" style="--d:5">
-              When I want to relax, I mostly grab my <a href="#photography" data-route="photography" data-sound="whisper">camera</a> and get close to nature.
+              When I want to relax, I mostly grab my <a href="#gallery" data-route="gallery" data-sound="whisper">camera</a> and get close to nature.
             </p>
 
             <p class="section-lead stagger" style="--d:6">Over the past 8 years, I have spent time on:</p>
             <ul class="editorial-list">
-              <li class="stagger" style="--d:7">Helping <span class="hover-term" tabindex="0" data-popover="blackbird" data-sound="whisper">Blackbird.AI</span> catch narrative attacks early: coordinated disinformation and bot campaigns aimed at brands and national security organizations. I worked on multi-agent systems, risk calculations and data pipelines that run them at scale.</li>
+              <li class="stagger" style="--d:7">Narrative attack detection at <span class="hover-term" tabindex="0" data-popover="blackbird" data-sound="whisper">Blackbird.AI</span>: catching coordinated disinformation and bot campaigns aimed at brands and national security organizations early. I worked on multi-agent systems, risk calculations and data pipelines that ran them at scale.</li>
               <li class="stagger" style="--d:8">Bangla NLP at Giga Tech, back when few resources existed. I built datasets and models for NER, sentiment and lemmatization (BanNERD, SentiGOLD, BanLemma), published at NAACL, KDD and EMNLP.</li>
               <li class="stagger" style="--d:9">Whatever the problem needed before that: computer vision at Width.ai, OCR, eKYC and spoof detection at Sheba, and speaker recognition research at North South University.</li>
             </ul>
@@ -1389,7 +1389,7 @@
           <nav class="side-nav stagger" style="--d:1" aria-label="Primary">
             <a href="#home" class="side-nav-link active" data-route="home" data-sound="whisper">Home</a>
             <a href="#research" class="side-nav-link" data-route="research" data-sound="whisper">Research</a>
-            <a href="#photography" class="side-nav-link" data-route="photography" data-sound="whisper">Photography</a>
+            <a href="#gallery" class="side-nav-link" data-route="gallery" data-sound="whisper">Gallery</a>
           </nav>
         </div>
 
@@ -1397,7 +1397,7 @@
         <div class="home-strip-wrap">
           <div class="strip-meta-bar">
             <span>Wildlife &amp; travel</span>
-            <a href="#photography" data-route="photography" data-sound="whisper">All photography →</a>
+            <a href="#gallery" data-route="gallery" data-sound="whisper">Full gallery →</a>
           </div>
           <div class="clothesline-wire" aria-hidden="true"></div>
           <div id="homePhotoStrip" class="wide photo-strip"></div>
@@ -1415,11 +1415,11 @@
       </section>
 
       <!-- =====================================================================
-           VIEW 4: PHOTOGRAPHY
+           VIEW 3: GALLERY
            ===================================================================== -->
-      <section id="view-photography" class="view">
+      <section id="view-gallery" class="view">
         <div class="content-frame prose">
-          <h2 class="page-title">Photography</h2>
+          <h2 class="page-title">Gallery</h2>
           <p style="max-width: 60ch;">
             Time away from the terminal — mostly birds, wildlife, and travel across Bangladesh, shot patiently on foot. Full archive on
             <a href="https://www.flickr.com/photos/125744710@N08/" target="_blank" rel="noopener">Flickr</a>
@@ -1429,14 +1429,8 @@
 
           <div class="photo-stats">
             <div>
-              <span class="stat-num" id="photoCountStat">8</span> frames displayed ·
-              <span id="photoSourceStat">Live Flickr</span>
-            </div>
-            <div class="control-group">
-              <span>source:</span>
-              <button class="text-toggle active" data-source="flickr" data-sound="whisper">live flickr</button>
-              <span>/</span>
-              <button class="text-toggle" data-source="demo" data-sound="whisper">sample set</button>
+              <span class="stat-num" id="photoCountStat">1</span> frames displayed ·
+              <span id="photoSourceStat">from Flickr</span>
             </div>
           </div>
         </div>
@@ -1444,7 +1438,7 @@
         <div class="wide">
           <div id="flickrStatus" class="flickr-status">
             <span id="flickrStatusText"></span>
-            <button id="flickrRetryDemo" class="btn-ghost">Use Sample Set</button>
+            <a class="btn-ghost" href="https://www.flickr.com/photos/125744710@N08/" target="_blank" rel="noopener">Open Flickr ↗</a>
           </div>
 
           <div class="photo-controls">
@@ -1527,7 +1521,6 @@
        ========================================================================= */
     const PHOTO_CONFIG = {
       flickrUserId: "125744710@N08",
-      defaultSource: "flickr",
     };
 
     const AGENT_CONFIG = {
@@ -1548,72 +1541,8 @@
       color: "#4B6843",
     };
 
-    const DEMO_PHOTOS = [
-      LOCAL_HERO_PHOTO,
-      {
-        id: "p2",
-        filename: "Hail Haor wetland",
-        location: "Hail Haor, Moulvibazar",
-        camera: "350mm · f/6.3 · ISO 400",
-        url: "https://picsum.photos/id/10/900/650",
-        hue: 148,
-        color: "#476956",
-      },
-      {
-        id: "p3",
-        filename: "Lawachara rainforest",
-        location: "Lawachara National Park",
-        camera: "90mm · f/5 · overcast",
-        url: "https://picsum.photos/id/28/900/740",
-        hue: 92,
-        color: "#6C8253",
-      },
-      {
-        id: "p4",
-        filename: "Baikka Beel sanctuary",
-        location: "Baikka Beel, Srimangal",
-        camera: "280mm · f/6.3 · dusk",
-        url: "https://picsum.photos/id/16/900/720",
-        hue: 212,
-        color: "#3F5E7D",
-      },
-      {
-        id: "p5",
-        filename: "Tanguar Haor winter",
-        location: "Tanguar Haor, Sunamganj",
-        camera: "150mm · f/5.6 · winter",
-        url: "https://picsum.photos/id/29/900/680",
-        hue: 222,
-        color: "#68788C",
-      },
-      {
-        id: "p6",
-        filename: "Sylhet monsoon",
-        location: "Sylhet, Bangladesh",
-        camera: "24mm · f/4 · rain",
-        url: "https://picsum.photos/id/164/900/1150",
-        hue: 195,
-        color: "#4F788C",
-      },
-      {
-        id: "p7",
-        filename: "Purbachal morning",
-        location: "Purbachal, Dhaka",
-        camera: "300mm · 1/1250s",
-        url: "https://picsum.photos/id/76/900/1160",
-        hue: 48,
-        color: "#C7A652",
-      },
-      {
-        id: "p8",
-        filename: "Golden estuary",
-        location: "Khulna, Bangladesh",
-        camera: "70–350mm G",
-        url: "https://picsum.photos/id/184/900/1100",
-        hue: 22,
-        color: "#C47A53",
-      },
-    ];
+    // Shown before the Flickr feed arrives, or if it can't be reached
+    const FALLBACK_PHOTOS = [LOCAL_HERO_PHOTO];
 
     const POPOVER_DATA = {
       "intelligent-lab": {
@@ -1764,9 +1693,8 @@
       route: "home",
       mode: localStorage.getItem("pf_site_mode") || "light",
       hero: localStorage.getItem("pf_hero_v2") || "himalayas",
-      photoSource: PHOTO_CONFIG.defaultSource,
       photoSort: "curated",
-      activePhotos: [...DEMO_PHOTOS],
+      activePhotos: [...FALLBACK_PHOTOS],
       flickrPhotos: null,
       lightboxIndex: 0,
     };
@@ -2696,8 +2624,10 @@
        ROUTING
        ========================================================================= */
     function navigate(route) {
-      const valid = ["home", "research", "photography"];
-      const target = valid.includes(route) ? route : "home";
+      const valid = ["home", "research", "gallery"];
+      const aliases = { photography: "gallery" }; // keep old #photography links working
+      const resolved = aliases[route] || route;
+      const target = valid.includes(resolved) ? resolved : "home";
       state.route = target;
 
       $$(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${target}`));
@@ -2757,7 +2687,7 @@
     }
 
     /* =========================================================================
-       PHOTOGRAPHY GALLERY, POLAROID / DARKROOM STRIP & LIVE FLICKR LOADER
+       GALLERY, POLAROID / DARKROOM STRIP & LIVE FLICKR LOADER
        ========================================================================= */
     function getSortedPhotos() {
       const list = [...state.activePhotos];
@@ -2770,7 +2700,7 @@
       const tilts = ["-2.1deg", "1.4deg", "-1.1deg", "2.2deg", "-1.6deg"];
       const sourceList = state.flickrPhotos && state.flickrPhotos.length
         ? state.flickrPhotos.slice(0, 5)
-        : DEMO_PHOTOS.slice(0, 5);
+        : FALLBACK_PHOTOS;
 
       strip.innerHTML = sourceList
         .map(
@@ -2797,10 +2727,7 @@
       const photos = getSortedPhotos();
       const grid = $("#photoGrid");
       $("#photoCountStat").textContent = photos.length;
-      $("#photoSourceStat").textContent =
-        state.photoSource === "flickr" && state.flickrPhotos
-          ? `Live Flickr (${PHOTO_CONFIG.flickrUserId})`
-          : "Curated Sample Set";
+      $("#photoSourceStat").textContent = state.flickrPhotos ? "from Flickr" : "loading from Flickr…";
 
       $("#spectrumBar").classList.toggle("visible", state.photoSort === "color");
 
@@ -2830,10 +2757,15 @@
       };
     }
 
-    function loadFlickrFeed({ silent = false } = {}) {
+    function showFlickrError(reason) {
+      console.error(`Gallery: ${reason}`);
+      $("#flickrStatusText").textContent = `${reason} Showing what's saved here; the full archive is on Flickr.`;
+      $("#flickrStatus").classList.add("visible");
+      $("#photoSourceStat").textContent = "Flickr unavailable";
+    }
+
+    function loadFlickrFeed() {
       const statusBox = $("#flickrStatus");
-      const statusText = $("#flickrStatusText");
-      if (!silent) statusBox.classList.add("visible");
 
       if (state.flickrPhotos && state.flickrPhotos.length) {
         state.activePhotos = [...state.flickrPhotos];
@@ -2843,16 +2775,11 @@
         return;
       }
 
-      if (!silent) statusText.textContent = `Fetching photostream from Flickr (${PHOTO_CONFIG.flickrUserId})...`;
-
       let settled = false;
       const timer = setTimeout(() => {
         if (settled) return;
         settled = true;
-        if (!silent) statusText.textContent = "Flickr feed timed out. Showing curated sample set.";
-        state.activePhotos = [...DEMO_PHOTOS];
-        renderHomeStrip();
-        renderPhotoGrid();
+        showFlickrError("Flickr is taking too long to respond.");
       }, 6500);
 
       window.__onFlickrFeed = (data) => {
@@ -2860,7 +2787,7 @@
         settled = true;
         clearTimeout(timer);
         if (!data || !Array.isArray(data.items) || !data.items.length) {
-          if (!silent) statusText.textContent = "No public photos returned from Flickr feed.";
+          showFlickrError("Flickr returned no public photos.");
           return;
         }
         const parsed = data.items.map((item, idx) => {
@@ -2881,7 +2808,7 @@
           };
         });
         state.flickrPhotos = parsed;
-        if (state.photoSource === "flickr") state.activePhotos = [...parsed];
+        state.activePhotos = [...parsed];
         statusBox.classList.remove("visible");
         renderHomeStrip();
         renderPhotoGrid();
@@ -2896,15 +2823,12 @@
         if (settled) return;
         settled = true;
         clearTimeout(timer);
-        if (!silent) statusText.textContent = "Could not reach Flickr directly. Showing sample set.";
-        state.activePhotos = [...DEMO_PHOTOS];
-        renderHomeStrip();
-        renderPhotoGrid();
+        showFlickrError("Couldn't reach Flickr.");
       };
       document.body.appendChild(script);
     }
 
-    function initPhotographyControls() {
+    function initGalleryControls() {
       $$("[data-sort]").forEach((btn) => {
         btn.addEventListener("click", () => {
           state.photoSort = btn.dataset.sort;
@@ -2913,28 +2837,15 @@
         });
       });
 
-      const setSource = (src) => {
-        state.photoSource = src;
-        $$("[data-source]").forEach((b) => b.classList.toggle("active", b.dataset.source === src));
-        if (src === "flickr") loadFlickrFeed({ silent: false });
-        else {
-          $("#flickrStatus").classList.remove("visible");
-          state.activePhotos = [...DEMO_PHOTOS];
-          renderPhotoGrid();
-        }
-      };
-
-      $$("[data-source]").forEach((btn) => btn.addEventListener("click", () => setSource(btn.dataset.source)));
-      $("#flickrRetryDemo").addEventListener("click", () => setSource("demo"));
       renderHomeStrip();
       renderPhotoGrid();
-      if (PHOTO_CONFIG.defaultSource === "flickr") loadFlickrFeed({ silent: true });
+      loadFlickrFeed();
     }
 
     /* =========================================================================
        LIGHTBOX & READER MODALS
        ========================================================================= */
-    let currentLightboxList = DEMO_PHOTOS;
+    let currentLightboxList = FALLBACK_PHOTOS;
 
     function openLightbox(index, list) {
       currentLightboxList = list || getSortedPhotos();
@@ -3008,7 +2919,7 @@
     initPopovers();
     initRouting();
     renderResearch();
-    initPhotographyControls();
+    initGalleryControls();
     initLightbox();
     initReader();
   </script>
