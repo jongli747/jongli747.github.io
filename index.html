@@ -1,59 +1,3016 @@
 <!DOCTYPE html>
-<html>
-<head profile="http://www.w3.org/2005/10/profile">
-<link rel="icon" 
-      type="image/png" 
-      href="./img/favicon.webp">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Labib Chowdhury</title>
-<link rel="stylesheet" href="./stylesheet.css">
+<html lang="en" data-mode="light" data-hero="himalayas">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Labib Imam Chowdhury — Machine Learning Engineer</title>
+  <meta
+    name="description"
+    content="Machine learning engineer and researcher in Dhaka. Bangla NLP, LLMs, speaker recognition, and production ML systems. Published at NAACL, EMNLP, ACM KDD, and IEEE."
+  />
+
+  <!-- Link previews (WhatsApp, LinkedIn, X, Slack…) -->
+  <link rel="canonical" href="https://labibchowdhury.dev/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://labibchowdhury.dev/" />
+  <meta property="og:site_name" content="Labib Imam Chowdhury" />
+  <meta property="og:title" content="Labib Imam Chowdhury — Machine Learning Engineer" />
+  <meta property="og:description" content="Machine learning engineer and researcher in Dhaka. Bangla NLP, LLMs, speaker recognition, and production ML systems. Published at NAACL, EMNLP, ACM KDD, and IEEE." />
+  <meta property="og:image" content="https://labibchowdhury.dev/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A snow-capped Himalayan peak above hazy hills, with two red cable cars on the wires in front" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@Labib747" />
+  <meta name="twitter:title" content="Labib Imam Chowdhury — Machine Learning Engineer" />
+  <meta name="twitter:description" content="Machine learning engineer and researcher in Dhaka. Bangla NLP, LLMs, speaker recognition, and production ML systems. Published at NAACL, EMNLP, ACM KDD, and IEEE." />
+  <meta name="twitter:image" content="https://labibchowdhury.dev/img/og-image.jpg" />
+  <meta name="twitter:image:alt" content="A snow-capped Himalayan peak above hazy hills, with two red cable cars on the wires in front" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffffff'/%3E%3Ccircle cx='32' cy='32' r='17' fill='%23111111'/%3E%3C/svg%3E" />
+  <link rel="alternate icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="alternate" type="text/markdown" href="./llms.txt" title="Plain-text summary for AI assistants" />
+
+  <!-- Nordic Editorial Typography: Schibsted Grotesk + IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================================
+       1. NEWSPRINT LIGHT & DARKROOM DARK TOKENS (Nordic Typography)
+       ========================================================================= */
+    :root,
+    [data-mode="light"] {
+      --bg: #FFFFFF;
+      --surface: #F5F5F4;
+      --surface-elevated: #FFFFFF;
+      --ink: #111111;
+      --ink-muted: #5C5C5C;
+      --ink-faint: #949494;
+      --border: #E6E6E6;
+      --border-strong: #BDBDBD;
+      --dotted-rule: rgba(17, 17, 17, 0.36);
+      --accent: #1442A6;
+      --accent-soft: rgba(20, 66, 166, 0.08);
+      --status: #16803C;
+      --selection-bg: #DCE6FF;
+      --selection-ink: #111111;
+      --backdrop: rgba(255, 255, 255, 0.94);
+      --polaroid-bg: #FCFBF9;
+      --polaroid-shadow: 0 3px 12px rgba(17, 17, 17, 0.09);
+      --popover-shadow: 0 14px 36px rgba(17, 17, 17, 0.12);
+
+      --font-display: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    }
+
+    [data-mode="light"][data-hero="bangladesh"] {
+      --accent: #1E5E3A;
+      --accent-soft: rgba(30, 94, 58, 0.09);
+      --selection-bg: #D9EFE2;
+    }
+
+    [data-mode="light"][data-hero="himalayas"] {
+      --accent: #1442A6;
+      --accent-soft: rgba(20, 66, 166, 0.08);
+      --selection-bg: #DCE6FF;
+    }
+
+    [data-mode="dark"] {
+      --bg: #121211;
+      --surface: #1B1B19;
+      --surface-elevated: #21211F;
+      --ink: #EEEDE9;
+      --ink-muted: #9A9891;
+      --ink-faint: #66645E;
+      --border: #292926;
+      --border-strong: #44433E;
+      --dotted-rule: rgba(238, 237, 233, 0.36);
+      --accent: #7BA4F7;
+      --accent-soft: rgba(123, 164, 247, 0.14);
+      --status: #4CA872;
+      --selection-bg: #263A63;
+      --selection-ink: #F5F7FA;
+      --backdrop: rgba(18, 18, 17, 0.94);
+      --polaroid-bg: #252421;
+      --polaroid-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+      --popover-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+    }
+
+    [data-mode="dark"][data-hero="bangladesh"] {
+      --accent: #6CC48E;
+      --accent-soft: rgba(108, 196, 142, 0.14);
+      --selection-bg: #1E3E2C;
+    }
+
+    /* =========================================================================
+       2. BASE & RESET
+       ========================================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    ::selection {
+      background: var(--selection-bg);
+      color: var(--selection-ink);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      line-height: 1.68;
+      transition: background-color 260ms ease, color 260ms ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1.5px dotted var(--dotted-rule);
+      padding-bottom: 1px;
+      transition: color 150ms ease, border-color 150ms ease, border-bottom-style 150ms ease;
+    }
+
+    a:hover {
+      color: var(--accent);
+      border-bottom-style: solid;
+      border-bottom-color: var(--accent);
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* =========================================================================
+       3. PAGE SHELL & TOP-RIGHT FLOATING CONTROLS (dutilh.net style)
+       ========================================================================= */
+    .shell {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: clamp(20px, 3vh, 34px) clamp(16px, 3vw, 32px) 64px;
+      position: relative;
+    }
+
+    .content-frame {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .wide {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    /* Floating top-right Light/Dark + Sound square controls */
+    .site-float-actions {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .icon-btn {
+      width: 34px;
+      height: 34px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: color-mix(in srgb, var(--surface-elevated) 86%, transparent);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--ink-muted);
+      transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease, transform 140ms ease;
+    }
+
+    .icon-btn:hover {
+      color: var(--accent);
+      border-color: var(--border-strong);
+      background: var(--surface-elevated);
+    }
+
+    .icon-btn.active {
+      color: var(--accent);
+      border-color: var(--border-strong);
+    }
+
+    /* Agent button: blinks its eyes on hover, opens a small panel to the left */
+    .agent-btn .agent-eye {
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .agent-btn:hover .agent-eye,
+    .agent-btn[aria-expanded="true"] .agent-eye {
+      animation: agentBlink 1.6s ease-in-out infinite;
+    }
+
+    @keyframes agentBlink {
+      0%, 86%, 100% { transform: scaleY(1); }
+      92% { transform: scaleY(0.15); }
+    }
+
+    .agent-panel {
+      position: absolute;
+      top: 0;
+      right: calc(100% + 8px);
+      width: min(300px, calc(100vw - 72px));
+      padding: 14px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      animation: fadeSlide 180ms ease;
+    }
+
+    .agent-panel[hidden] {
+      display: none;
+    }
+
+    .agent-panel-title {
+      margin: 0 0 6px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+
+    .agent-panel-text {
+      margin: 0 0 12px;
+      font-size: 0.88rem;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .agent-panel-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .agent-panel-foot {
+      margin: 10px 0 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-faint);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .agent-btn .agent-eye { animation: none !important; }
+      .agent-panel { animation: none; }
+    }
+
+    @media (max-width: 640px) {
+      .site-float-actions {
+        top: 10px;
+        right: 10px;
+      }
+      .icon-btn {
+        width: 30px;
+        height: 30px;
+      }
+    }
+
+    /* =========================================================================
+       4. ORGANIC SVG-MASKED BYZANTINE MOSAIC HERO (dutilh.net style)
+       ========================================================================= */
+    .hero-stage {
+      width: 100%;
+      margin: 0 auto 24px;
+      display: none;
+    }
+
+    body.is-home .hero-stage {
+      display: block;
+    }
+
+    .hero-frame {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .hero-canvas-mask {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .hero-canvas {
+      display: block;
+      height: 235px;
+      width: max(100%, 640px);
+      margin-left: calc((100% - max(100%, 640px)) * 0.5);
+      touch-action: none;
+      cursor: pointer;
+    }
+
+    @media (min-width: 768px) {
+      .hero-canvas {
+        height: 325px;
+      }
+    }
+
+    .hero-bar {
+      max-width: 820px;
+      margin: 6px auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    /* Minimal scene switcher: three resting dots, one accent dot slides between them */
+    .hero-dots {
+      --dot-slot: 24px;
+      --dot-active: 7px;
+      --i: 0;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .hero-dot {
+      width: var(--dot-slot);
+      height: var(--dot-slot);
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+    }
+
+    .hero-dot::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--ink-faint);
+      opacity: 0.55;
+      transition: opacity 160ms ease, transform 160ms ease;
+    }
+
+    .hero-dot:hover::before {
+      opacity: 1;
+      transform: scale(1.25);
+    }
+
+    .hero-dot:focus-visible {
+      outline: 1.5px solid var(--accent);
+      outline-offset: -3px;
+    }
+
+    .hero-dots-indicator {
+      position: absolute;
+      top: 50%;
+      left: calc((var(--dot-slot) - var(--dot-active)) / 2);
+      width: var(--dot-active);
+      height: var(--dot-active);
+      border-radius: 50%;
+      background: var(--accent);
+      pointer-events: none;
+      transform: translate(calc(var(--i) * var(--dot-slot)), -50%);
+      transition: transform 360ms cubic-bezier(0.65, 0, 0.35, 1), background-color 200ms ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-dots-indicator { transition: none; }
+    }
+
+    .text-toggle {
+      color: var(--ink-muted);
+      padding: 2px 3px;
+      transition: color 140ms ease;
+    }
+
+    .text-toggle:hover {
+      color: var(--ink);
+    }
+
+    .text-toggle.active {
+      color: var(--accent);
+      border-bottom: 1.5px dotted var(--accent);
+    }
+
+    .easter-toast {
+      position: absolute;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%) translateY(6px);
+      padding: 5px 11px;
+      background: color-mix(in srgb, var(--ink) 88%, transparent);
+      color: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      border-radius: 3px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 240ms ease, transform 240ms ease;
+      white-space: nowrap;
+    }
+
+    .easter-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* =========================================================================
+       5. TWO-COLUMN EDITORIAL LAYOUT (Left Content + Right Vertical Nav)
+       ========================================================================= */
+    .subpage-back {
+      display: none;
+      margin: 12px 0 22px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    body:not(.is-home) .subpage-back {
+      display: block;
+    }
+
+    .home-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 620px) 150px;
+      justify-content: space-between;
+      align-items: start;
+      gap: 32px 44px;
+    }
+
+    .home-title {
+      margin: 0 0 12px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(2.15rem, 4.6vw, 3.2rem);
+      letter-spacing: -0.032em;
+      line-height: 1.07;
+      color: var(--ink);
+    }
+
+    .home-subtitle {
+      margin: 0 0 14px;
+      font-size: 1.02rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* Right-Side Stacked Vertical Navigation (dutilh.net signature) */
+    .side-nav {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      padding-top: 10px;
+      font-size: 0.94rem;
+    }
+
+    .side-nav-link {
+      position: relative;
+      left: 0;
+      color: var(--ink-muted);
+      border-bottom: 1.5px solid transparent;
+      padding-bottom: 1px;
+      transition: left 180ms cubic-bezier(0.22, 1, 0.36, 1), color 150ms ease, border-color 150ms ease;
+    }
+
+    .side-nav-link:hover {
+      left: 6px;
+      color: var(--ink);
+      border-bottom-color: transparent;
+    }
+
+    .side-nav-link.active {
+      left: 4px;
+      color: var(--accent);
+      font-weight: 500;
+      border-bottom: 1.5px dotted var(--accent);
+    }
+
+    .side-nav-link.active:hover {
+      left: 8px;
+      border-bottom-style: solid;
+    }
+
+    @media (max-width: 780px) {
+      .home-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .side-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 14px 20px;
+        padding: 0 0 14px;
+        border-bottom: 1px solid var(--border);
+        order: -1;
+      }
+      .side-nav-link:hover,
+      .side-nav-link.active,
+      .side-nav-link.active:hover {
+        left: 0;
+      }
+    }
+
+    /* Presence line + inline message drawer */
+    .presence-row {
+      margin: 0 0 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    .presence-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--status);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .presence-dot::after {
+      content: "";
+      position: absolute;
+      inset: -3px;
+      border-radius: 50%;
+      border: 1px solid var(--status);
+      opacity: 0.45;
+      animation: pulse 2.6s ease-out infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.8); opacity: 0.55; }
+      70% { transform: scale(1.7); opacity: 0; }
+      100% { transform: scale(1.7); opacity: 0; }
+    }
+
+    .presence-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--ink);
+      border-bottom: 1.5px dotted var(--dotted-rule);
+      padding-bottom: 1px;
+      transition: color 150ms ease, border-color 150ms ease;
+    }
+
+    .presence-btn:hover {
+      color: var(--accent);
+      border-bottom-style: solid;
+      border-bottom-color: var(--accent);
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .btn-editorial {
+      padding: 6px 12px;
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      border-radius: 2px;
+      border: 1px solid var(--ink);
+      transition: opacity 150ms ease;
+    }
+
+    .btn-editorial:hover {
+      opacity: 0.85;
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .btn-ghost {
+      padding: 5px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 2px;
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--ink-muted);
+      transition: border-color 150ms ease, color 150ms ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    /* =========================================================================
+       6. VIEWS, STAGGERED ENTRANCES, INLINE METRICS & HOVER POPOVERS
+       ========================================================================= */
+    .view {
+      display: none;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    .stagger {
+      opacity: 0;
+      transform: translateY(8px);
+      animation: fadeInUp 460ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation-delay: calc(var(--d, 0) * 65ms);
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stagger {
+        opacity: 1;
+        transform: none;
+        animation: none;
+      }
+    }
+
+    .prose p {
+      margin: 0 0 1.2em;
+    }
+
+    /* Interactive cursor-help terms & inline sparkline popovers */
+    .hover-term {
+      position: relative;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      cursor: help;
+      border-bottom: 1.5px dotted var(--dotted-rule);
+      padding-bottom: 1px;
+      transition: color 150ms ease, border-color 150ms ease;
+    }
+
+    .hover-term:hover,
+    .hover-term:focus-visible {
+      color: var(--accent);
+      border-bottom-style: solid;
+      border-bottom-color: var(--accent);
+      outline: none;
+    }
+
+    .hover-card {
+      position: fixed;
+      z-index: 110;
+      width: min(300px, calc(100vw - 28px));
+      padding: 13px 15px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 4px;
+      box-shadow: var(--popover-shadow);
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 150ms ease, transform 150ms ease;
+    }
+
+    .hover-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hover-card-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .hover-card-title {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .hover-card-body {
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: var(--ink-muted);
+    }
+
+    .hover-card-meta {
+      margin-top: 8px;
+      padding-top: 7px;
+      border-top: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-faint);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .section-lead {
+      margin: 26px 0 11px;
+      color: var(--ink-muted);
+    }
+
+    .editorial-list {
+      list-style: none;
+      margin: 0 0 24px;
+      padding: 0;
+    }
+
+    .editorial-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 8px;
+    }
+
+    .editorial-list li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: var(--ink-faint);
+    }
+
+    .press-line {
+      margin: 22px 0 0;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .press-line strong {
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* =========================================================================
+       7. HOME BOTTOM PHOTO STRIP:
+          Light Mode = Tilted Archival Polaroids
+          Dark Mode  = Darkroom Clothesline with Wooden Clothespins!
+       ========================================================================= */
+    .home-strip-wrap {
+      margin-top: 52px;
+      position: relative;
+    }
+
+    .strip-meta-bar {
+      max-width: 820px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+
+    .clothesline-wire {
+      display: none;
+      height: 1px;
+      max-width: 960px;
+      margin: 0 auto -6px;
+      background: linear-gradient(90deg, transparent, var(--border-strong) 8%, var(--border-strong) 92%, transparent);
+    }
+
+    [data-mode="dark"] .clothesline-wire {
+      display: block;
+    }
+
+    .photo-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 18px 16px;
+      padding-top: 6px;
+    }
+
+    .strip-card {
+      position: relative;
+      text-align: left;
+      padding: 8px 8px 11px;
+      background: var(--polaroid-bg);
+      border: 1px solid var(--border);
+      box-shadow: var(--polaroid-shadow);
+      transform: rotate(var(--rot, 0deg));
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 260ms ease, border-color 200ms ease;
+    }
+
+    .strip-card:hover {
+      transform: translateY(-5px) rotate(0deg);
+      border-color: var(--border-strong);
+      z-index: 3;
+    }
+
+    /* Wooden darkroom clothespin shown only in Dark Mode */
+    .clothespin {
+      display: none;
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 10px;
+      height: 20px;
+      background: linear-gradient(180deg, #B88A56 0%, #8E6439 100%);
+      border: 1px solid #593D20;
+      border-radius: 1.5px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+      z-index: 2;
+    }
+
+    .clothespin::after {
+      content: "";
+      position: absolute;
+      top: 9px;
+      left: 1px;
+      right: 1px;
+      height: 2px;
+      background: #423A32;
+    }
+
+    [data-mode="dark"] .clothespin {
+      display: block;
+    }
+
+    .strip-frame {
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .strip-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1), filter 320ms ease;
+    }
+
+    [data-mode="dark"] .strip-frame img {
+      filter: contrast(0.95) saturate(0.84) brightness(0.9);
+    }
+
+    .strip-card:hover .strip-frame img {
+      transform: scale(1.035);
+      filter: none;
+    }
+
+    .strip-caption {
+      margin-top: 8px;
+      font-style: italic;
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: center;
+    }
+
+    @media (max-width: 780px) {
+      .photo-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .photo-strip .strip-card:nth-child(5) {
+        display: none;
+      }
+    }
+
+    /* =========================================================================
+       8. SUB-PAGES: RESEARCH, PHOTOGRAPHY
+       ========================================================================= */
+    .page-title {
+      margin: 0 0 12px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .photo-stats {
+      margin: 22px 0 24px;
+      padding: 14px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .stat-num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .photo-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 0 auto 18px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+    }
+
+    .control-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .spectrum-bar {
+      height: 3px;
+      width: 100%;
+      margin-bottom: 18px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, #b85042, #c98a3e, #8a9a5b, #3d7a80, #3b5998, #6b5b7b);
+      opacity: 0;
+      transform: scaleX(0.98);
+      transition: opacity 280ms ease, transform 280ms ease;
+    }
+
+    .spectrum-bar.visible {
+      opacity: 0.85;
+      transform: scaleX(1);
+    }
+
+    .photo-grid {
+      columns: 3 260px;
+      column-gap: 16px;
+    }
+
+    .photo-item {
+      break-inside: avoid;
+      margin-bottom: 20px;
+      cursor: pointer;
+      display: block;
+      width: 100%;
+      text-align: left;
+    }
+
+    .photo-frame {
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-item:hover .photo-frame img {
+      transform: scale(1.02);
+    }
+
+    .photo-meta {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      color: var(--ink-faint);
+    }
+
+    .photo-item:hover .photo-meta {
+      color: var(--ink-muted);
+    }
+
+    .color-pip {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1px solid rgba(128, 128, 128, 0.25);
+    }
+
+    .flickr-status {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      color: var(--ink-muted);
+      margin-bottom: 14px;
+      padding: 8px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      display: none;
+    }
+
+    .flickr-status.visible {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Editorial Rows (Research) */
+    .data-list {
+      margin-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .data-row-static {
+      width: 100%;
+      text-align: left;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: baseline;
+    }
+
+    .data-title {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.12rem;
+      letter-spacing: -0.015em;
+      line-height: 1.3;
+    }
+
+    .data-title a {
+      border-bottom: none;
+    }
+
+    .data-title a:hover {
+      color: var(--accent);
+    }
+
+    .data-desc {
+      margin: 0 0 8px;
+      font-size: 0.91rem;
+      color: var(--ink-muted);
+      max-width: 54ch;
+    }
+
+    .data-metric {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .data-metric-val {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .data-metric-unit {
+      font-size: 0.72rem;
+      color: var(--ink-faint);
+    }
+
+    .row-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-top: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+    }
+
+    .row-detail-btn {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      border-bottom: 1.5px dotted var(--dotted-rule);
+      padding-bottom: 1px;
+      transition: color 140ms ease, border-color 140ms ease;
+    }
+
+    .row-detail-btn:hover {
+      color: var(--accent);
+      border-bottom-style: solid;
+      border-bottom-color: var(--accent);
+    }
+
+    @media (max-width: 560px) {
+      .data-row-static {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+      .data-metric {
+        text-align: left;
+      }
+    }
+
+    /* =========================================================================
+       9. FOOTER
+       ========================================================================= */
+    .site-footer {
+      max-width: 820px;
+      margin: 64px auto 0;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .copyright {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-faint);
+    }
+
+    /* =========================================================================
+       10. LIGHTBOX & PUBLICATION READER MODALS
+       ========================================================================= */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: var(--backdrop);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+      animation: fadeSlide 180ms ease;
+    }
+
+    .lightbox-inner {
+      max-width: 920px;
+      width: 100%;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lightbox-img {
+      max-height: 76vh;
+      max-width: 100%;
+      object-fit: contain;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .lightbox-bar {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    .reader-sheet {
+      width: min(620px, 100%);
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 3px;
+      padding: 28px;
+    }
+
+    .reader-links {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
 </head>
-<body>
+<body class="is-home">
+  <!-- Fixed Top-Right Controls: Light/Dark Theme + Sound (dutilh.net signature) -->
+  <div class="site-float-actions">
+    <button
+      id="modeToggleBtn"
+      class="icon-btn"
+      type="button"
+      title="Toggle Light / Dark mode (Key: D)"
+      aria-label="Toggle light or dark mode"
+      data-sound="whisper"
+    >
+      <svg id="modeToggleIcon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+    </button>
+    <button
+      id="soundToggleBtn"
+      class="icon-btn"
+      type="button"
+      title="Toggle subtle interaction sounds"
+      aria-label="Toggle subtle interaction sounds"
+      aria-pressed="false"
+    >
+      <svg id="soundToggleIcon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+    </button>
+    <button
+      id="agentToggleBtn"
+      class="icon-btn agent-btn"
+      type="button"
+      title="Reading this with an AI?"
+      aria-label="Open AI agent options"
+      aria-expanded="false"
+      aria-controls="agentPanel"
+      data-sound="whisper"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path class="agent-eye" d="M15 13v2"/><path class="agent-eye" d="M9 13v2"/></svg>
+    </button>
 
-<div class="sidenav">
-    <div class="navblock">
-        <div class="navblock_text">
-            <a style="color:#3498DB" href="./index.html">About</a>
-            <a href="./resume.html">Resume</a>
-            <a href="./research.html">Research</a>
-            <a href="./contact.html">Contact</a>
-            <!-- <a href="./portfolio.html">Portfolio</a>
-            <a href="./blog.html">Blog</a> -->
+    <div id="agentPanel" class="agent-panel" role="dialog" aria-label="AI agent options" hidden>
+      <p class="agent-panel-title">beep boop · agent mode</p>
+      <p class="agent-panel-text">Asking an AI about me? There's a plain-text version of this site written for it.</p>
+      <div class="agent-panel-actions">
+        <button id="agentCopyBtn" class="btn-editorial" type="button" data-sound="whisper">Copy for your AI</button>
+        <a id="agentAskClaude" class="btn-ghost" target="_blank" rel="noopener" data-sound="whisper">Ask Claude ↗</a>
+        <a id="agentAskChatGPT" class="btn-ghost" target="_blank" rel="noopener" data-sound="whisper">Ask ChatGPT ↗</a>
+      </div>
+      <p class="agent-panel-foot">
+        <span id="agentStatus" aria-live="polite"></span>
+        <a href="./llms.txt" target="_blank" rel="noopener">/llms.txt</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="shell">
+    <!-- =======================================================================
+         LIVE INTERACTIVE BYZANTINE MOSAIC HERO (Click canvas to crossfade modes)
+         ======================================================================= -->
+    <section class="hero-stage" aria-label="Interactive Byzantine mosaic hero">
+      <div id="heroFrame" class="hero-frame">
+        <div class="hero-canvas-mask">
+          <canvas
+            id="heroCanvas"
+            class="hero-canvas"
+            role="img"
+            width="2080"
+            height="650"
+            aria-label="Mosaic of Ama Dablam and Himalayan peaks on a gold ground, with fog in the valleys"
+            title="Click mosaic to crossfade Gold / Stipple / Night Lapis · Find the hidden blue tile (Keys: 1, 2, 3 · D)"
+          ></canvas>
         </div>
-    </div>
-    <div class="footer">
-        <p>&copy;2023 labibchowdhury</p>
-    </div>
-</div>
+        <div id="easterToast" class="easter-toast" aria-live="polite"></div>
+      </div>
 
-<div class="main">
-    <div >
-        <img src="./img/labib.jpg" alt="Labib Chowdhury" class="about_photo">
-    </div>
-
-    <div class="about_text">
-        <h2>Labib Imam Chowdhury</h2>
-        <!-- <p>Hi, I'm Labib Imam Chowdhury, you can call me Labib</p> -->
-        <p2 style="font-size:13.0pt">As a seasoned Machine Learning Engineer and Researcher, 
-            I bring with me four years of expertise in the ML/DL field. Currently, 
-            I hold the position of a Machine Learning Engineer at BLACKBIRD.AI, 
-            where my primary focus lies in multilingual Natural Language Processing.
-            Beyond my role as an engineer, I am an avid researcher, dedicated to resolving data imbalance challenges in the domains of Medical Imaging and Biometrics.
-            My experience extends to successfully managing teams comprising 8-10 individuals, overseeing multiple projects ranging from $300K to $2.8M in budget.
-            
-            In addition to my engineering and research endeavors, I offer consultancy services to startups or companies facing difficulties with their machine learning projects. Feel free to reach out to me via email or connect with me on LinkedIn for further discussion.</p2>
-        <div class="about_links_wrapper">
-            <a class="about_links" target="blank" href="https://www.linkedin.com/in/labib-chowdhury-nsucse/"><img src = './img/icons/174857.png'style="width:45px;height:45px;"></a>
-            <a class="about_links" target="blank" href="https://github.com/jongli747"><img src = './img/icons/25231.png'style="width:45px;height:45px;"></a>
-            <a class="about_links" target="blank" href="https://scholar.google.com/citations?user=wV_lM9wAAAAJ&hl=en&authuser=1"><img src = './img/icons/scholar.png'style="width:45px;height:45px;background-color:white;"></a>
-            <a class="about_links" target="blank" href="https://www.researchgate.net/profile/Labib-Chowdhury-2"><img src = './img/icons/ResearchGate_icon_SVG.svg.png'style="width:45px;height:45px;"></a>
-            <a class="about_links" target="blank" href="https://twitter.com/Labib747"><img src = './img/icons/Twitter-Logo.png'style="width:45px;height:45px;"></a>
-            <a class="about_links" target="blank" href="https://www.flickr.com/photos/125744710@N08/"><img src = './img/icons/flickr-icon-logo-vector.svg'style="width:45px;height:45px;"></a>
+      <div class="hero-bar">
+        <div id="heroDots" class="hero-dots" role="group" aria-label="Switch mosaic scene">
+          <span class="hero-dots-indicator" aria-hidden="true"></span>
+          <button class="hero-dot active" data-hero-btn="himalayas" aria-label="Himalayas" aria-pressed="true" title="Himalayas" data-sound="whisper"></button>
+          <button class="hero-dot" data-hero-btn="bangladesh" aria-label="Bangladesh" aria-pressed="false" title="Bangladesh" data-sound="whisper"></button>
+          <button class="hero-dot" data-hero-btn="dhaka" aria-label="Dhaka" aria-pressed="false" title="Dhaka" data-sound="whisper"></button>
         </div>
+      </div>
+    </section>
+
+    <!-- Subpage Top-Left Back Link (mirrors dutilh.net sub-pages) -->
+    <div class="content-frame subpage-back">
+      <a href="#home" data-route="home" data-sound="whisper">← Home</a>
     </div>
-</div>
 
+    <main>
+      <!-- =====================================================================
+           VIEW 1: HOME (Two-Column Editorial Layout + Vertical Right Nav)
+           ===================================================================== -->
+      <section id="view-home" class="view active">
+        <div class="content-frame home-grid">
+          <div class="prose">
+            <h1 class="home-title stagger" style="--d:0">Labib Imam Chowdhury</h1>
+            <p class="home-subtitle stagger" style="--d:1">
+              Building ML systems that survive contact with the real world.
+            </p>
 
+            <div class="presence-row stagger" style="--d:2">
+              <span class="presence-dot" aria-hidden="true"></span>
+              <span>
+                Open to senior ML roles, research &amp; consulting.
+                <a class="presence-btn" href="https://x.com/messages/compose?recipient_id=1227295871756144640" target="_blank" rel="noopener" data-sound="whisper">
+                  Send me a message
+                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                </a>
+              </span>
+            </div>
 
+            <p class="stagger" style="--d:3">
+              Hi! It's Labib. I am an ML Engineer and researcher based out of Dhaka, Bangladesh. Currently @<span class="hover-term" tabindex="0" data-popover="intelligent-lab" data-sound="whisper">Intelligent Lab</span>,
+              helping enterprises with their AI transformations, building domain-specific LLMs/VLMs/agents, and helping startups validate their evals.
+            </p>
+
+            <p class="stagger" style="--d:4">
+              I do like to follow frontier AI research. I genuinely believe world models are something that will surprise us more in the near future.
+              Currently studying what the <a href="https://en.wikipedia.org/wiki/Cerebellum" target="_blank" rel="noopener">cerebellum</a> would look like in AI.
+              If you are into realtime AI, <a href="https://twitter.com/Labib747" target="_blank" rel="noopener">ping me</a>. Would love to talk.
+            </p>
+
+            <p class="stagger" style="--d:5">
+              When I want to relax, I mostly grab my <a href="#photography" data-route="photography" data-sound="whisper">camera</a> and get close to nature.
+            </p>
+
+            <p class="section-lead stagger" style="--d:6">Over the past 8 years, I have spent time on:</p>
+            <ul class="editorial-list">
+              <li class="stagger" style="--d:7">Helping <span class="hover-term" tabindex="0" data-popover="blackbird" data-sound="whisper">Blackbird.AI</span> catch narrative attacks early: coordinated disinformation and bot campaigns aimed at brands and national security organizations. I worked on multi-agent systems, risk calculations and data pipelines that run them at scale.</li>
+              <li class="stagger" style="--d:8">Bangla NLP at Giga Tech, back when few resources existed. I built datasets and models for NER, sentiment and lemmatization (BanNERD, SentiGOLD, BanLemma), published at NAACL, KDD and EMNLP.</li>
+              <li class="stagger" style="--d:9">Whatever the problem needed before that: computer vision at Width.ai, OCR, eKYC and spoof detection at Sheba, and speaker recognition research at North South University.</li>
+            </ul>
+
+            <p class="press-line stagger" style="--d:12">
+              <strong>Published in:</strong>
+              <a href="#research" data-route="research">NAACL Findings</a>,
+              <a href="#research" data-route="research">ACM KDD</a>,
+              <a href="#research" data-route="research">EMNLP Findings</a>,
+              <a href="#research" data-route="research">IEEE Access</a>,
+              <a href="#research" data-route="research">IEEE BIOSIG</a>,
+              <a href="#research" data-route="research">MDPI Applied Sciences</a>,
+              <a href="#research" data-route="research">IEEE IGARSS</a>.
+            </p>
+          </div>
+
+          <!-- Right-Side Stacked Vertical Navigation -->
+          <nav class="side-nav stagger" style="--d:1" aria-label="Primary">
+            <a href="#home" class="side-nav-link active" data-route="home" data-sound="whisper">Home</a>
+            <a href="#research" class="side-nav-link" data-route="research" data-sound="whisper">Research</a>
+            <a href="#photography" class="side-nav-link" data-route="photography" data-sound="whisper">Photography</a>
+          </nav>
+        </div>
+
+        <!-- Home Bottom Strip: Tilted Polaroids (Light) / Darkroom Clothesline (Dark) -->
+        <div class="home-strip-wrap">
+          <div class="strip-meta-bar">
+            <span>Wildlife &amp; travel</span>
+            <a href="#photography" data-route="photography" data-sound="whisper">All photography →</a>
+          </div>
+          <div class="clothesline-wire" aria-hidden="true"></div>
+          <div id="homePhotoStrip" class="wide photo-strip"></div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           VIEW 2: RESEARCH
+           ===================================================================== -->
+      <section id="view-research" class="view">
+        <div class="content-frame">
+          <h2 class="page-title">Research</h2>
+          <div id="researchList" class="data-list"></div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           VIEW 4: PHOTOGRAPHY
+           ===================================================================== -->
+      <section id="view-photography" class="view">
+        <div class="content-frame prose">
+          <h2 class="page-title">Photography</h2>
+          <p style="max-width: 60ch;">
+            Time away from the terminal — mostly birds, wildlife, and travel across Bangladesh, shot patiently on foot. Full archive on
+            <a href="https://www.flickr.com/photos/125744710@N08/" target="_blank" rel="noopener">Flickr</a>
+            and
+            <a href="https://www.instagram.com/through_labibs_lens/" target="_blank" rel="noopener">Instagram</a>.
+          </p>
+
+          <div class="photo-stats">
+            <div>
+              <span class="stat-num" id="photoCountStat">8</span> frames displayed ·
+              <span id="photoSourceStat">Live Flickr</span>
+            </div>
+            <div class="control-group">
+              <span>source:</span>
+              <button class="text-toggle active" data-source="flickr" data-sound="whisper">live flickr</button>
+              <span>/</span>
+              <button class="text-toggle" data-source="demo" data-sound="whisper">sample set</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="wide">
+          <div id="flickrStatus" class="flickr-status">
+            <span id="flickrStatusText"></span>
+            <button id="flickrRetryDemo" class="btn-ghost">Use Sample Set</button>
+          </div>
+
+          <div class="photo-controls">
+            <span>Click any frame for EXIF &amp; full view · ← → to navigate</span>
+            <div class="control-group">
+              <span>sort by</span>
+              <button class="text-toggle active" data-sort="curated" data-sound="whisper">curated</button>
+              <span>/</span>
+              <button class="text-toggle" data-sort="color" data-sound="whisper">color</button>
+            </div>
+          </div>
+
+          <div id="spectrumBar" class="spectrum-bar" aria-hidden="true"></div>
+          <div id="photoGrid" class="photo-grid"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- =======================================================================
+         FOOTER
+         ======================================================================= -->
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="mailto:labib.nsucse@gmail.com">Email</a>
+        <a href="https://scholar.google.com/citations?user=wV_lM9wAAAAJ" target="_blank" rel="noopener">Scholar</a>
+        <a href="https://github.com/jongli747" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/labib-chowdhury-nsucse/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.flickr.com/photos/125744710@N08/" target="_blank" rel="noopener">Flickr</a>
+        <a href="https://twitter.com/Labib747" target="_blank" rel="noopener">X</a>
+        <a href="https://www.instagram.com/through_labibs_lens/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+      <div class="copyright">© 2026 Labib Imam Chowdhury</div>
+    </footer>
+  </div>
+
+  <!-- Floating Hover Detail Card (dutilh.net interactive bio popovers) -->
+  <div id="hoverCard" class="hover-card" role="tooltip" aria-hidden="true">
+    <div id="hcKicker" class="hover-card-kicker"></div>
+    <div id="hcTitle" class="hover-card-title"></div>
+    <div id="hcBody" class="hover-card-body"></div>
+    <div id="hcMeta" class="hover-card-meta"></div>
+  </div>
+
+  <!-- Photo Lightbox Modal with EXIF Bar -->
+  <div id="lightboxModal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Photograph preview">
+    <div class="lightbox-inner">
+      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lightboxTitle" style="color:var(--ink); font-weight:500;"></strong>
+          <span id="lightboxSub" style="margin-left:8px;"></span>
+        </div>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button id="lbPrev" class="btn-ghost">← Prev</button>
+          <button id="lbNext" class="btn-ghost">Next →</button>
+          <a id="lbSourceLink" class="btn-ghost" href="#" target="_blank" rel="noopener" style="border-bottom:1px solid var(--border-strong); display:none;">Flickr ↗</a>
+          <button id="lbClose" class="btn-ghost">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Publication Notes Reader Modal -->
+  <div id="readerModal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Publication details">
+    <div class="reader-sheet">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:16px; margin-bottom:10px;">
+        <h3 id="readerTitle" class="page-title" style="margin:0; font-size:1.25rem;"></h3>
+        <button id="readerClose" class="btn-ghost">Close</button>
+      </div>
+      <div id="readerMetric" style="font-family:var(--font-mono); font-size:0.8rem; color:var(--accent); margin-bottom:14px;"></div>
+      <div id="readerBody" class="prose" style="font-size:0.95rem;"></div>
+      <div id="readerLinks" class="reader-links"></div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       DATA & CONFIGURATION
+       ========================================================================= */
+    const PHOTO_CONFIG = {
+      flickrUserId: "125744710@N08",
+      defaultSource: "flickr",
+    };
+
+    const AGENT_CONFIG = {
+      siteUrl: "https://labibchowdhury.dev",
+      llmsPath: "./llms.txt",
+      askClaudeBase: "https://claude.ai/new?q=",
+      askChatGPTBase: "https://chatgpt.com/?q=",
+    };
+
+    const LOCAL_HERO_PHOTO = {
+      id: "local-bird",
+      filename: "Blue-throated Barbet",
+      location: "Sundarbans, BD",
+      camera: "70–350mm G · f/4 · 1/800s · ISO 640",
+      url: "./img/bird.jpg",
+      fallbackUrl: "",
+      hue: 118,
+      color: "#4B6843",
+    };
+
+    const DEMO_PHOTOS = [
+      LOCAL_HERO_PHOTO,
+      {
+        id: "p2",
+        filename: "Hail Haor wetland",
+        location: "Hail Haor, Moulvibazar",
+        camera: "350mm · f/6.3 · ISO 400",
+        url: "https://picsum.photos/id/10/900/650",
+        hue: 148,
+        color: "#476956",
+      },
+      {
+        id: "p3",
+        filename: "Lawachara rainforest",
+        location: "Lawachara National Park",
+        camera: "90mm · f/5 · overcast",
+        url: "https://picsum.photos/id/28/900/740",
+        hue: 92,
+        color: "#6C8253",
+      },
+      {
+        id: "p4",
+        filename: "Baikka Beel sanctuary",
+        location: "Baikka Beel, Srimangal",
+        camera: "280mm · f/6.3 · dusk",
+        url: "https://picsum.photos/id/16/900/720",
+        hue: 212,
+        color: "#3F5E7D",
+      },
+      {
+        id: "p5",
+        filename: "Tanguar Haor winter",
+        location: "Tanguar Haor, Sunamganj",
+        camera: "150mm · f/5.6 · winter",
+        url: "https://picsum.photos/id/29/900/680",
+        hue: 222,
+        color: "#68788C",
+      },
+      {
+        id: "p6",
+        filename: "Sylhet monsoon",
+        location: "Sylhet, Bangladesh",
+        camera: "24mm · f/4 · rain",
+        url: "https://picsum.photos/id/164/900/1150",
+        hue: 195,
+        color: "#4F788C",
+      },
+      {
+        id: "p7",
+        filename: "Purbachal morning",
+        location: "Purbachal, Dhaka",
+        camera: "300mm · 1/1250s",
+        url: "https://picsum.photos/id/76/900/1160",
+        hue: 48,
+        color: "#C7A652",
+      },
+      {
+        id: "p8",
+        filename: "Golden estuary",
+        location: "Khulna, Bangladesh",
+        camera: "70–350mm G",
+        url: "https://picsum.photos/id/184/900/1100",
+        hue: 22,
+        color: "#C47A53",
+      },
+    ];
+
+    const POPOVER_DATA = {
+      "intelligent-lab": {
+        kicker: "Mar 2026 — Present · Singapore / Remote",
+        title: "Intelligent Lab",
+        body: "Co-founder & Director of Engineering. AI research and delivery: enterprise AI transformation, domain-specific LLMs, VLMs and agents, and evals.",
+        left: "LLMs · Agents · Evals",
+        right: "Active",
+      },
+      "blackbird": {
+        kicker: "Oct 2023 — Mar 2026 · New York (Remote)",
+        title: "Blackbird.AI",
+        body: "Machine Learning Engineer. Multi-agent systems, risk calculations and data pipelines for detecting narrative attacks, for enterprise and government clients.",
+        left: "Agents · Risk Scoring · Pipelines",
+        right: "2.5 yrs",
+      },
+      "gigatech": {
+        kicker: "Apr 2022 — Aug 2023 · Dhaka",
+        title: "Giga Tech Limited",
+        body: "Built foundational Bangla NLP datasets & models at scale — BanNERD (85K), SentiGOLD (70K), and BanLemma (96.36% accuracy).",
+        left: "NAACL · ACM KDD · EMNLP",
+        right: "3 papers",
+      },
+      "publications": {
+        kicker: "2020 — 2025 · 7 Peer-Reviewed Papers",
+        title: "Published Venues",
+        body: "NAACL Findings (2025), ACM KDD (2023), EMNLP Findings (2023), IEEE Access (2021), IEEE BIOSIG (2021), MDPI App. Sci. (2020), IEEE IGARSS (2020).",
+        left: "Bangla NLP · Speech · Vision",
+        right: "Click to view →",
+      },
+    };
+
+    const RESEARCH_PAPERS = [
+      {
+        id: "bannerd",
+        venue: "NAACL Findings",
+        year: "2025",
+        title: "BanNERD: A Benchmark Dataset and Context-Driven Approach for Bangla Named Entity Recognition",
+        summary: "Introduces an 85K-sentence Bangla NER dataset across 29 domains and proposes BanNERCEM, a context-ensemble method achieving 81.85% macro F1 across 10 entity classes.",
+        details: [
+          "BanNERD addresses the shortage of broad-domain Bangla NER benchmarks by compiling 85,000 annotated sentences spanning 29 distinct domains and 10 entity categories.",
+          "Alongside the corpus, we propose BanNERCEM, a context-driven ensemble approach that reaches 81.85% macro F1 and outperforms prior Bangla NER baselines."
+        ],
+        paperUrl: "https://aclanthology.org/2025.findings-naacl.380/",
+        codeUrl: "",
+      },
+      {
+        id: "sentigold",
+        venue: "ACM KDD",
+        year: "2023",
+        title: "SentiGOLD: A Large Bangla Gold Standard Multi-Domain Sentiment Analysis Dataset and its Evaluation",
+        summary: "A 70K-sample gold-standard Bangla sentiment analysis dataset spanning 30 domains, annotated by linguists with 0.88 inter-annotator agreement. Applied Data Science Track.",
+        details: [
+          "SentiGOLD provides 70,000 linguist-verified Bangla sentiment examples across 30 domains with strong annotation reliability (0.88 inter-annotator agreement).",
+          "Accepted to the ACM KDD Applied Data Science Track with comprehensive evaluations across classical and transformer-based multilingual and Bangla models."
+        ],
+        paperUrl: "https://arxiv.org/abs/2306.06147v1",
+        codeUrl: "",
+      },
+      {
+        id: "banlemma",
+        venue: "EMNLP Findings",
+        year: "2023",
+        title: "BanLemma: A Word Formation Dependent Rule and Dictionary Based Bangla Lemmatizer",
+        summary: "A rule- and dictionary-based Bangla lemmatizer analyzing suffix markers by morpho-syntactic values, achieving 96.36% accuracy on linguist-annotated test data.",
+        details: [
+          "BanLemma decomposes Bangla inflections using morpho-syntactic suffix rules paired with a curated lexical dictionary.",
+          "Evaluated on linguist-annotated test benchmarks, it reaches 96.36% accuracy with strong cross-benchmark consistency and fast deterministic runtime."
+        ],
+        paperUrl: "https://aclanthology.org/2023.findings-emnlp.240/",
+        codeUrl: "",
+      },
+      {
+        id: "bsl-angular",
+        venue: "IEEE Access",
+        year: "2021",
+        title: "Generalization of Bangla Sign Language Recognition Using Angular Loss Functions",
+        summary: "Evaluates deep learning models for Bangla Sign Language recognition under inter-dataset testing, showing angular margin losses improve cross-dataset generalization.",
+        details: [
+          "Standard sign-language classifiers often overfit to lighting and background cues within a single dataset.",
+          "Using strict inter-dataset evaluation, we show that angular margin loss functions learn substantially more transferable representations for Bangla Sign Language."
+        ],
+        paperUrl: "https://ieeexplore.ieee.org/abstract/document/9646960",
+        codeUrl: "",
+      },
+      {
+        id: "curricular-sincnet",
+        venue: "IEEE BIOSIG",
+        year: "2021",
+        title: "Curricular SincNet: Towards Robust Deep Speaker Recognition by Emphasizing Hard Samples in Latent Space",
+        summary: "Proposes CL-SincNet for speaker recognition using curriculum learning with angular margin losses on hard samples, reducing error rate by 4% over baseline SincNet.",
+        details: [
+          "CL-SincNet adapts curriculum learning to raw-waveform speaker recognition by progressively emphasizing hard training samples in latent space via angular margin penalties.",
+          "Reduces speaker recognition error rate by roughly 4% compared to the baseline SincNet architecture."
+        ],
+        paperUrl: "https://ieeexplore.ieee.org/abstract/document/9548296",
+        codeUrl: "https://github.com/jongli747/Curricular-SincNet",
+      },
+      {
+        id: "robust-dsr",
+        venue: "MDPI Applied Sciences",
+        year: "2020",
+        title: "Robust Deep Speaker Recognition: Learning Latent Representation with Joint Angular Margin Loss",
+        summary: "Learns robust speaker representations via joint angular margin loss in latent space, improving deep speaker verification under challenging cross-dataset conditions.",
+        details: [
+          "Explores discriminative latent speaker embeddings trained with a joint angular margin objective.",
+          "Improves verification robustness across mismatched acoustic conditions and cross-dataset evaluation splits."
+        ],
+        paperUrl: "https://www.mdpi.com/2076-3417/10/21/7522",
+        codeUrl: "https://github.com/jongli747/robust-dsr",
+      },
+      {
+        id: "crop-yield",
+        venue: "IEEE IGARSS",
+        year: "2020",
+        title: "A Deep Gaussian Process for Forecasting Crop Yield and Time Series Analysis of Precipitation Based in Munshiganj, Bangladesh",
+        summary: "Combines LSTM-based rainfall time-series analysis with Deep Gaussian Processes to forecast potato yields in Munshiganj using remote sensing data.",
+        details: [
+          "Pairs satellite remote-sensing indicators with LSTM precipitation modeling and Deep Gaussian Processes to forecast regional potato crop yields in Munshiganj, Bangladesh."
+        ],
+        paperUrl: "https://ieeexplore.ieee.org/abstract/document/9323423",
+        codeUrl: "",
+      },
+    ];
+
+    const HERO_SCENES = [
+      {
+        id: "himalayas",
+        label: "Himalayas",
+        aria: "Interactive Byzantine tessera mosaic of Ama Dablam and Himalayan peaks on a gold ground, with drifting fog in the valleys",
+      },
+      {
+        id: "bangladesh",
+        label: "Bangladesh",
+        aria: "Interactive Byzantine tessera mosaic of green Bangladeshi hills, coconut palms, winding river and wooden nouka on a gold ground",
+      },
+      {
+        id: "dhaka",
+        label: "Dhaka",
+        aria: "Interactive Byzantine tessera mosaic of Louis Kahn's Jatiya Sangsad Bhaban in Dhaka reflected in Crescent Lake on a gold ground",
+      },
+    ];
+
+    /* =========================================================================
+       STATE & DOM HELPERS
+       ========================================================================= */
+    const state = {
+      route: "home",
+      mode: localStorage.getItem("pf_site_mode") || "light",
+      hero: localStorage.getItem("pf_hero_v2") || "himalayas",
+      photoSource: PHOTO_CONFIG.defaultSource,
+      photoSort: "curated",
+      activePhotos: [...DEMO_PHOTOS],
+      flickrPhotos: null,
+      lightboxIndex: 0,
+    };
+
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+    function fallbackDataUrl(label, bg = "#F5F5F4") {
+      const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='600' height='750'>
+        <rect width='100%' height='100%' fill='${bg}'/>
+        <text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle'
+          font-family='monospace' font-size='15' fill='#5C5C5C'>${label}</text>
+      </svg>`;
+      return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+    }
+
+    function handleImgError(imgEl, fallbackUrl, label, color) {
+      if (fallbackUrl && imgEl.dataset.triedFallback !== "1") {
+        imgEl.dataset.triedFallback = "1";
+        imgEl.src = fallbackUrl;
+        return;
+      }
+      imgEl.onerror = null;
+      imgEl.src = fallbackDataUrl(label, color || "#F5F5F4");
+    }
+
+    /* =========================================================================
+       WHISPER INTERACTION SOUNDS (Web Audio API, opt-in via top-right speaker)
+       ========================================================================= */
+    const soundEngine = {
+      enabled: false,
+      ctx: null,
+      lastTs: 0,
+      play(nx = 0.5, ny = 0.5, strength = 1, kind = "tile") {
+        if (!this.enabled) return;
+        const now = performance.now();
+        if (now - this.lastTs < 48) return;
+        this.lastTs = now;
+        try {
+          if (!this.ctx) {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (!AC) return;
+            this.ctx = new AC();
+          }
+          if (this.ctx.state === "suspended") this.ctx.resume();
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          if (kind === "whisper") {
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(340 + nx * 160, this.ctx.currentTime);
+            gain.gain.setValueAtTime(0.0001, this.ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.014 * strength, this.ctx.currentTime + 0.006);
+            gain.gain.exponentialRampToValueAtTime(0.0001, this.ctx.currentTime + 0.07);
+          } else {
+            const notes = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66];
+            const idx = Math.floor(Math.max(0, Math.min(0.999, nx)) * notes.length);
+            osc.type = "sine";
+            osc.frequency.setValueAtTime(notes[idx] * (1 + (0.5 - ny) * 0.08), this.ctx.currentTime);
+            gain.gain.setValueAtTime(0.0001, this.ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.026 * strength, this.ctx.currentTime + 0.008);
+            gain.gain.exponentialRampToValueAtTime(0.0001, this.ctx.currentTime + 0.16);
+          }
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+          osc.start();
+          osc.stop(this.ctx.currentTime + 0.18);
+        } catch {
+          // Ignore blocked audio contexts
+        }
+      },
+    };
+
+    /* =========================================================================
+       BYZANTINE GOLD-LEAF MOSAIC ENGINE (2080x650 Retina)
+       Click canvas to smoothly crossfade: Gold Mosaic -> Ink Stipple -> Cobalt Night
+       Hidden Easter Egg: Click the single sapphire-blue tile in the gold sky!
+       ========================================================================= */
+    const MOSAIC_W = 1040;
+    const MOSAIC_H = 325;
+    const M_COLS = 114;
+    const M_ROWS = 34;
+    const CELL_W = MOSAIC_W / M_COLS;
+    const CELL_H = MOSAIC_H / M_ROWS;
+    const BLUE_TILE_COL = 46;
+    const BLUE_TILE_ROW = 8;
+
+    function tileHash(c, r, salt = 0) {
+      const n = Math.sin(c * 127.1 + r * 311.7 + salt * 74.7) * 43758.5453;
+      return n - Math.floor(n);
+    }
+
+    function shadeRgb(rgb, delta) {
+      const r = Math.max(0, Math.min(255, Math.round(rgb[0] + delta)));
+      const g = Math.max(0, Math.min(255, Math.round(rgb[1] + delta)));
+      const b = Math.max(0, Math.min(255, Math.round(rgb[2] + delta)));
+      return `rgb(${r},${g},${b})`;
+    }
+
+    const TESSERAE = [];
+    (function buildTesseraGrid() {
+      const halfW = M_COLS * 0.5;
+      const halfH = M_ROWS * 0.5;
+      const boxW = halfW - 3.6;
+      const boxH = halfH - 2.6;
+      const cornerR = 5.4;
+
+      for (let r = 0; r < M_ROWS; r++) {
+        for (let c = 0; c < M_COLS; c++) {
+          const h1 = tileHash(c, r, 1);
+          const h2 = tileHash(c, r, 2);
+          const h3 = tileHash(c, r, 3);
+          const h4 = tileHash(c, r, 4);
+
+          // Organic deckled perimeter wave + per-tile stone noise (smooth 100% solid interior, feathered outer 2.6 tiles)
+          const deckleWave = Math.sin(c * 0.27 + r * 0.41) * 0.48 + Math.cos(c * 0.63 - r * 0.52) * 0.34;
+          const dx = Math.abs(c + 0.5 - halfW) - (boxW - cornerR);
+          const dy = Math.abs(r + 0.5 - halfH) - (boxH - cornerR);
+          const sdf = Math.hypot(Math.max(dx, 0), Math.max(dy, 0)) + Math.min(Math.max(dx, dy), 0) - cornerR;
+          const edgeAlpha = Math.max(0, Math.min(1, 1 - (sdf + deckleWave + (h4 - 0.5) * 0.7) / 2.65));
+
+          const stagger = (r % 2 === 0 ? -0.24 : 0.24) + (h1 - 0.5) * 0.72;
+          const jY = (h2 - 0.5) * 0.62;
+          const tW = CELL_W * (0.78 + h3 * 0.11);
+          const tH = CELL_H * (0.76 + h4 * 0.11);
+          const x = c * CELL_W + (CELL_W - tW) * 0.5 + stagger;
+          const y = r * CELL_H + (CELL_H - tH) * 0.5 + jY;
+          const tiltAngle = h1 * Math.PI * 2;
+
+          TESSERAE.push({
+            c, r, x, y, w: tW, h: tH,
+            cx: x + tW * 0.5,
+            cy: y + tH * 0.5,
+            edgeAlpha,
+            toneVar: (h3 - 0.5) * 34,
+            glintPhase: h2 * Math.PI * 2,
+            glintRate: 0.7 + h4 * 1.1,
+            nx: Math.cos(tiltAngle),
+            ny: Math.sin(tiltAngle),
+            isStar: h1 > 0.968 && r < 17,
+            h1, h2,
+          });
+        }
+      }
+    })();
+
+    const SMALTI = {
+      goldLight: [228, 190, 88],
+      goldMid: [196, 150, 52],
+      goldDeep: [148, 106, 30],
+      goldGlint: [248, 224, 134],
+      jewelBlue: [46, 94, 206],
+      lapisDeep: [18, 34, 70],
+      lapisMid: [28, 52, 104],
+      lapisLight: [44, 76, 138],
+      starGold: [244, 216, 128],
+      snowBright: [244, 242, 236],
+      snowMid: [220, 224, 228],
+      alpenPeach: [242, 214, 186],
+      fogWhite: [236, 238, 236],
+      fogSilver: [198, 205, 210],
+      slateLight: [122, 144, 166],
+      slateMid: [76, 98, 124],
+      slateDark: [44, 58, 78],
+      obsidian: [28, 34, 44],
+      teaBright: [112, 162, 92],
+      teaMid: [78, 128, 72],
+      teaDeep: [50, 92, 54],
+      forestDark: [32, 56, 40],
+      pineDeep: [26, 42, 36],
+      meadowOlive: [118, 134, 92],
+      waterBright: [128, 174, 202],
+      waterMid: [82, 128, 160],
+      waterDeep: [48, 82, 114],
+      waterNight: [24, 46, 82],
+      waterGlint: [224, 236, 244],
+      concreteLight: [212, 206, 194],
+      concreteMid: [176, 169, 156],
+      concreteDark: [124, 118, 108],
+      travertine: [238, 234, 222],
+      apertureDark: [32, 38, 48],
+      apertureGlow: [248, 202, 98],
+      skylineWarm: [164, 142, 114],
+      skylineNight: [42, 58, 88],
+      woodHull: [108, 68, 42],
+      bambooRoof: [194, 146, 82],
+      vermilion: [204, 64, 50],
+      cobalt: [46, 98, 186],
+      marigold: [224, 166, 52],
+      flagWhite: [240, 236, 226],
+      flagGreen: [48, 134, 78],
+      stoneWall: [196, 186, 168],
+      windowAmber: [250, 204, 104],
+    };
+
+    const mosaicState = {
+      // 3 click-cycled renderings just like dutilh.net: 0=gold, 1=stipple, 2=stained-night
+      renderMode: 0,
+      prevMode: 0,
+      blend: 1,
+      px: -1000,
+      py: -1000,
+      pointerActive: false,
+      ripples: [],
+      easterSpark: 0,
+      t: 0,
+      lastTs: 0,
+      reducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+    };
+
+    function skyGroundColor(tile, night, t) {
+      if (night) {
+        const mc = state.hero === "himalayas" ? 26 : state.hero === "bangladesh" ? 56 : 90;
+        const mr = 7;
+        const dm = Math.hypot(tile.c - mc, tile.r - mr);
+        if (dm < 2.2 && Math.hypot(tile.c - (mc + 1.0), tile.r - (mr - 0.5)) > 1.8) {
+          return { rgb: SMALTI.goldGlint, gold: true };
+        }
+        if (tile.isStar && Math.sin(t * 2.0 + tile.glintPhase) > -0.2) {
+          return { rgb: SMALTI.starGold, gold: true };
+        }
+        const band = tile.r / M_ROWS;
+        return { rgb: band < 0.28 ? SMALTI.lapisDeep : band < 0.52 ? SMALTI.lapisMid : SMALTI.lapisLight, gold: false };
+      }
+      // Hidden single blue jewel tile Easter egg (dutilh.net nod!)
+      if (tile.c === BLUE_TILE_COL && tile.r === BLUE_TILE_ROW) {
+        return { rgb: SMALTI.jewelBlue, gold: true, isBlueEaster: true };
+      }
+      const v = tile.h1;
+      return { rgb: v > 0.78 ? SMALTI.goldLight : v > 0.25 ? SMALTI.goldMid : SMALTI.goldDeep, gold: true };
+    }
+
+    function evalHimalayasTile(tile, t, night) {
+      const { c, r } = tile;
+      const foreLeftY = 26.5 + Math.sin(c * 0.055) * 1.4 + (c > 36 ? (c - 36) * 0.18 : 0);
+      const foreRightY = 24.5 + (M_COLS - c) * 0.22;
+
+      if (c >= 30 && c <= 52) {
+        const u = (c - 30) / 22;
+        const flagRow = Math.round(25.8 + u * 2.2 + 4 * u * (1 - u) * 1.8 + Math.sin(t * 4.2 - c * 0.45) * 0.35);
+        if (r === flagRow && c % 2 === 0) {
+          const flags = [SMALTI.cobalt, SMALTI.flagWhite, SMALTI.vermilion, SMALTI.flagGreen, SMALTI.marigold];
+          return { rgb: flags[Math.floor((c - 30) / 2) % flags.length], gold: false };
+        }
+      }
+
+      const cottages = [
+        { x0: 11, x1: 15, y0: 27, y1: 29 },
+        { x0: 18, x1: 21, y0: 28, y1: 30 },
+        { x0: 24, x1: 26, y0: 29, y1: 30 },
+      ];
+      for (const h of cottages) {
+        if (c >= h.x0 && c <= h.x1 && r >= h.y0 && r <= h.y1) {
+          if (r === h.y0) return { rgb: SMALTI.obsidian, gold: false };
+          if (r === h.y0 + 1 && (c === h.x0 + 1 || c === h.x1 - 1)) {
+            return { rgb: night ? SMALTI.windowAmber : SMALTI.obsidian, gold: night };
+          }
+          return { rgb: night ? SMALTI.slateMid : SMALTI.stoneWall, gold: false };
+        }
+        const smokeCycle = Math.floor(t * 2.2 + h.x0) % 4;
+        if (c === h.x1 + (smokeCycle > 1 ? 1 : 0) && r === h.y0 - 1 - smokeCycle && smokeCycle < 3) {
+          return { rgb: night ? SMALTI.slateLight : SMALTI.fogWhite, gold: false };
+        }
+      }
+
+      if (r >= foreLeftY && c < 68) {
+        if (r < foreLeftY + 1.4 && (c % 5 === 1 || c % 7 === 2) && c > 28) return { rgb: SMALTI.pineDeep, gold: false };
+        return { rgb: night ? SMALTI.pineDeep : (tile.h2 > 0.5 ? SMALTI.meadowOlive : SMALTI.teaDeep), gold: false };
+      }
+      if (r >= foreRightY && c > 64) return { rgb: night ? SMALTI.obsidian : SMALTI.pineDeep, gold: false };
+
+      // Rolling luminous white valley fog banks
+      const fogShift = t * 1.35;
+      const fogWave1 = Math.sin((c - fogShift) * 0.14) * 1.4 + Math.cos((c + fogShift * 0.4) * 0.08) * 1.1;
+      const fogTop = 21.8 + fogWave1;
+      const fogBot = 26.2 + Math.sin((c - fogShift * 0.7) * 0.11) * 1.1;
+      if (r >= fogTop && r <= fogBot && c > 4 && c < 98) {
+        const isBright = tile.h1 > 0.35;
+        return { rgb: night ? (isBright ? SMALTI.slateLight : SMALTI.slateMid) : (isBright ? SMALTI.fogWhite : SMALTI.fogSilver), gold: false };
+      }
+
+      const hillLeft = 18.5 + Math.max(0, (c - 10) * 0.25) + Math.sin(c * 0.18) * 0.7;
+      const hillRight = 17.8 + Math.max(0, (98 - c) * 0.21) + Math.cos(c * 0.16) * 0.7;
+      if ((c < 52 && r >= hillLeft) || (c > 56 && r >= hillRight)) {
+        return { rgb: night ? SMALTI.obsidian : (r < 21 ? SMALTI.forestDark : SMALTI.pineDeep), gold: false };
+      }
+
+      // Iconic Ama Dablam spire (peak at col 75, row 3)
+      const amaPeakC = 75;
+      let amaRidgeR = 99;
+      if (c >= 48 && c <= 112) {
+        if (c <= 65) amaRidgeR = 23 - (c - 48) * 0.68;
+        else if (c <= amaPeakC) amaRidgeR = 11.4 - (c - 65) * 0.86;
+        else if (c <= 84) amaRidgeR = 2.8 + (c - amaPeakC) * 1.02;
+        else amaRidgeR = 12.0 + (c - 84) * 0.36;
+        amaRidgeR += Math.sin(c * 0.7) * 0.35;
+      }
+
+      if (r >= amaRidgeR) {
+        const ridgeSplit = amaPeakC + (r - 2.8) * 0.16 + Math.sin(r * 0.5) * 0.8;
+        const snowLine = 14.5 + Math.sin(c * 0.3) * 1.8;
+        if (c < ridgeSplit) {
+          if (r < snowLine) {
+            return { rgb: night ? SMALTI.snowMid : (c > ridgeSplit - 3.5 && r < 11 ? SMALTI.alpenPeach : SMALTI.snowBright), gold: false };
+          }
+          return { rgb: night ? SMALTI.slateDark : SMALTI.slateLight, gold: false };
+        }
+        if (r < snowLine - 2 && tile.h2 > 0.62) return { rgb: night ? SMALTI.slateDark : SMALTI.slateLight, gold: false };
+        return { rgb: night ? SMALTI.obsidian : (r < 14 ? SMALTI.slateMid : SMALTI.slateDark), gold: false };
+      }
+
+      // Blowing snow spindrift off summit
+      if (c > amaPeakC && c < amaPeakC + 16 && r >= 3 && r <= 5) {
+        const d = c - amaPeakC;
+        if (r === 3 + Math.floor(d * 0.13) && Math.sin(d * 0.55 - t * 4.2) > -0.15) {
+          return { rgb: night ? SMALTI.slateLight : SMALTI.snowBright, gold: false };
+        }
+      }
+
+      // Distant Everest / Lhotse ridge
+      if (c >= 2 && c <= 58) {
+        const mRidge = Math.min(10.5 + Math.abs(c - 18) * 0.58, 9.0 + Math.abs(c - 34) * 0.62) + Math.sin(c * 0.45) * 0.45;
+        if (r >= mRidge) {
+          const isShadow = (c > 18 && c < 25) || (c > 34 && c < 46);
+          if (r < 16.5) {
+            return { rgb: night ? (isShadow ? SMALTI.slateDark : SMALTI.slateLight) : (isShadow ? SMALTI.slateLight : SMALTI.snowBright), gold: false };
+          }
+          return { rgb: night ? SMALTI.obsidian : SMALTI.slateMid, gold: false };
+        }
+      }
+
+      return skyGroundColor(tile, night, t);
+    }
+
+    function evalBangladeshTile(tile, t, night) {
+      const { c, r } = tile;
+      const riverU = Math.max(0, (r - 15) / 18);
+      const riverCenter = 58 + Math.sin(riverU * Math.PI * 1.25 - 0.5) * 14 - riverU * 6;
+      const riverHalfW = 4.5 + riverU * 24;
+
+      const boats = [
+        { row: 27, phase: 0.25, speed: 2.3, dir: 1, len: 6 },
+        { row: 21, phase: 0.72, speed: 1.4, dir: -1, len: 4 },
+      ];
+      for (const b of boats) {
+        const bx = Math.round(36 + (((b.phase * 42 + t * b.speed * b.dir) % 42 + 42) % 42));
+        if (r === b.row - 1 && Math.abs(c - bx) <= Math.floor(b.len * 0.4)) {
+          return { rgb: night ? SMALTI.woodHull : SMALTI.bambooRoof, gold: false };
+        }
+        if (night && r === b.row - 1 && c === bx + b.dir * Math.floor(b.len * 0.55)) {
+          return { rgb: SMALTI.windowAmber, gold: true };
+        }
+        if (r === b.row && Math.abs(c - bx) <= Math.floor(b.len * 0.65)) {
+          return { rgb: SMALTI.woodHull, gold: false };
+        }
+        const dWake = (bx - b.dir * (Math.floor(b.len * 0.65) + 1) - c) * b.dir;
+        if (r === b.row && dWake >= 0 && dWake <= 5 && ((dWake + Math.floor(t * 5)) % 2 === 0)) {
+          return { rgb: night ? SMALTI.waterMid : SMALTI.waterGlint, gold: false };
+        }
+      }
+
+      if (r >= 16 && Math.abs(c - riverCenter) <= riverHalfW) {
+        if (Math.sin(c * 0.35 - t * 2.2 + r * 0.8) > 0.82 && tile.h1 > 0.45) {
+          return { rgb: night ? SMALTI.slateLight : SMALTI.waterGlint, gold: false };
+        }
+        const depth = Math.abs(c - riverCenter) / riverHalfW;
+        if (night) return { rgb: depth > 0.7 ? SMALTI.lapisDeep : SMALTI.waterNight, gold: false };
+        return { rgb: depth > 0.72 ? SMALTI.waterDeep : depth > 0.35 ? SMALTI.waterMid : SMALTI.waterBright, gold: false };
+      }
+
+      const teaCrest = 11.2 + Math.sin(c * 0.08) * 2.2 + Math.max(0, (c - 22) * 0.16);
+      if (r >= teaCrest && c < riverCenter) {
+        const terraceBand = Math.floor((r - teaCrest + Math.sin(c * 0.14) * 0.9) * 0.95) % 2 === 0;
+        if (r > 27 && c < 22) return { rgb: night ? SMALTI.obsidian : SMALTI.forestDark, gold: false };
+        if (night) return { rgb: terraceBand ? SMALTI.pineDeep : SMALTI.forestDark, gold: false };
+        return { rgb: terraceBand ? SMALTI.teaBright : (r > 23 ? SMALTI.teaDeep : SMALTI.teaMid), gold: false };
+      }
+
+      const rightBankCrest = 16.5 + Math.sin(c * 0.11) * 1.4 - Math.max(0, (c - 86) * 0.12);
+      if (r >= rightBankCrest && c > riverCenter) {
+        if (night && tile.h2 > 0.94 && Math.sin(t * 3.1 + tile.glintPhase) > 0.45) {
+          return { rgb: SMALTI.windowAmber, gold: true };
+        }
+        const deep = r > 24 || tile.h1 > 0.6;
+        return { rgb: night ? (deep ? SMALTI.obsidian : SMALTI.pineDeep) : (deep ? SMALTI.teaDeep : SMALTI.teaMid), gold: false };
+      }
+
+      const sway = Math.round(Math.sin(t * 1.7) * 0.65);
+      const palms = [
+        { baseC: 88, topR: 8, botR: 18, lean: -1 },
+        { baseC: 96, topR: 10, botR: 19, lean: 1 },
+        { baseC: 37, topR: 10, botR: 16, lean: -1 },
+      ];
+      for (const pm of palms) {
+        const crownC = pm.baseC + pm.lean + sway;
+        if (r >= pm.topR + 2 && r <= pm.botR) {
+          const u = (pm.botR - r) / (pm.botR - pm.topR);
+          if (c === Math.round(pm.baseC + (pm.lean + sway * 0.6) * u)) return { rgb: SMALTI.forestDark, gold: false };
+        }
+        if (Math.hypot((c - crownC) * 0.72, r - (pm.topR + 1)) <= 2.3 && r <= pm.topR + 2 && (c !== crownC || r !== pm.topR + 2)) {
+          return { rgb: night ? SMALTI.obsidian : SMALTI.forestDark, gold: false };
+        }
+      }
+
+      if (Math.hypot((c - 106) * 0.6, (r - 14.2) * 1.15) < 3.6) {
+        return { rgb: night ? SMALTI.obsidian : (r < 14 ? SMALTI.teaMid : SMALTI.forestDark), gold: false };
+      }
+
+      const mistBand = 14.8 + Math.sin((c - t * 1.1) * 0.16) * 0.9;
+      if (r >= mistBand && r <= mistBand + 1.9 && c > 44 && c < 84) {
+        return { rgb: night ? SMALTI.slateMid : SMALTI.fogWhite, gold: false };
+      }
+
+      for (let i = 0; i < 2; i++) {
+        const ec = Math.round(((18 + i * 16 + t * (2.6 + i * 0.6)) % (M_COLS - 8)) + 4);
+        const er = Math.round(9 + i * 2 + Math.sin(t * 2.8 + i * 2) * 0.7);
+        if (r === er && (c === ec || c === ec - 1)) return { rgb: SMALTI.snowBright, gold: false };
+      }
+
+      return skyGroundColor(tile, night, t);
+    }
+
+    function evalParliamentTile(c, r, night) {
+      if (c === 68 && r >= 2 && r <= 4) return { rgb: SMALTI.concreteDark, gold: false };
+      if (c >= 45 && c <= 69 && r >= 5 && r <= 7) {
+        if (r === 6 && (c === 48 || c === 54 || c === 60 || c === 66)) {
+          return { rgb: night ? SMALTI.apertureGlow : SMALTI.apertureDark, gold: night };
+        }
+        return { rgb: night ? SMALTI.slateMid : SMALTI.concreteMid, gold: false };
+      }
+      if (c >= 27 && c <= 87 && r >= 21 && r <= 22) {
+        if (c >= 56 && c <= 58) return { rgb: night ? SMALTI.apertureGlow : SMALTI.apertureDark, gold: night };
+        if (r === 21 && (c === 27 || c === 87)) return null;
+        return { rgb: night ? SMALTI.slateMid : SMALTI.concreteLight, gold: false };
+      }
+      if (c >= 32 && c <= 82 && r >= 8 && r <= 20) {
+        if ((c <= 35 || c >= 79) && r < 10) return null;
+        for (const tc of [39, 45, 69, 75]) {
+          if (r >= 11 && r <= 16 && Math.abs(c - tc) <= Math.floor((r - 11) * 0.36)) {
+            return { rgb: night ? SMALTI.apertureGlow : SMALTI.apertureDark, gold: night };
+          }
+        }
+        if (Math.hypot(c - 49.5, r - 14.5) <= 1.65 || Math.hypot(c - 64.5, r - 14.5) <= 1.65) {
+          return { rgb: night ? SMALTI.apertureGlow : SMALTI.apertureDark, gold: night };
+        }
+        if (c >= 56 && c <= 58 && r >= 10) {
+          if (night && r >= 13 && r <= 17 && c === 57) return { rgb: SMALTI.apertureGlow, gold: true };
+          return { rgb: night ? SMALTI.obsidian : SMALTI.apertureDark, gold: false };
+        }
+        if (r >= 17 && r <= 20 && (c === 45 || c === 69)) {
+          return { rgb: night ? SMALTI.apertureGlow : SMALTI.apertureDark, gold: night };
+        }
+        if (r === 10 || r === 13 || r === 16 || r === 19) {
+          return { rgb: night ? SMALTI.slateLight : SMALTI.travertine, gold: false };
+        }
+        if ((c >= 52 && c <= 55) || (c >= 59 && c <= 62)) {
+          const lit = c === 52 || c === 53 || c === 59 || c === 60;
+          return { rgb: night ? (lit ? SMALTI.slateLight : SMALTI.slateDark) : (lit ? SMALTI.concreteLight : SMALTI.concreteMid), gold: false };
+        }
+        const isLeft = c < 57;
+        return { rgb: night ? (isLeft ? SMALTI.slateMid : SMALTI.slateDark) : (isLeft ? SMALTI.concreteLight : SMALTI.concreteMid), gold: false };
+      }
+      return null;
+    }
+
+    function evalDhakaTile(tile, t, night) {
+      const { c, r } = tile;
+      const waterLine = 23;
+
+      const rickshaws = [
+        { minC: 2, maxC: 21, row: 23, speed: 3.1, dir: 1, hood: SMALTI.vermilion },
+        { minC: 93, maxC: 111, row: 23, speed: 2.7, dir: -1, hood: SMALTI.cobalt },
+        { minC: 94, maxC: 110, row: 24, speed: 2.1, dir: 1, hood: SMALTI.marigold },
+      ];
+      for (const rk of rickshaws) {
+        const span = rk.maxC - rk.minC;
+        const rc = Math.round(rk.minC + (((t * rk.speed * rk.dir) % span + span) % span));
+        if (r === rk.row && (c === rc || c === rc + rk.dir)) {
+          return { rgb: c === rc ? rk.hood : SMALTI.obsidian, gold: false };
+        }
+      }
+
+      if (r >= 23 && r <= 25 && (c < 23 - (r - 23) * 4 || c > 91 + (r - 23) * 4)) {
+        return { rgb: r === 23 ? (night ? SMALTI.slateMid : SMALTI.concreteLight) : (night ? SMALTI.pineDeep : SMALTI.teaDeep), gold: false };
+      }
+
+      if (r >= waterLine) {
+        const reflDepth = r - waterLine;
+        const waveShift = Math.round(Math.sin(t * 2.5 + r * 0.85 + c * 0.08) * (0.65 + reflDepth * 0.14));
+        const mirrored = evalParliamentTile(c + waveShift, waterLine - 1 - reflDepth, night);
+        if (mirrored && reflDepth < 10) {
+          const wBase = night ? SMALTI.waterNight : SMALTI.waterMid;
+          const mix = mirrored.gold ? 0.72 : 0.48;
+          return {
+            rgb: [
+              mirrored.rgb[0] * mix + wBase[0] * (1 - mix),
+              mirrored.rgb[1] * mix + wBase[1] * (1 - mix),
+              mirrored.rgb[2] * mix + wBase[2] * (1 - mix),
+            ],
+            gold: mirrored.gold,
+          };
+        }
+        if (Math.sin(c * 0.32 + t * 2.1 + r * 1.2) > 0.86 && tile.h1 > 0.4) {
+          return { rgb: night ? SMALTI.slateLight : SMALTI.waterGlint, gold: false };
+        }
+        return { rgb: night ? SMALTI.waterNight : (reflDepth < 4 ? SMALTI.waterBright : reflDepth < 8 ? SMALTI.waterMid : SMALTI.waterDeep), gold: false };
+      }
+
+      const parl = evalParliamentTile(c, r, night);
+      if (parl) return parl;
+
+      const treeSway = Math.round(Math.sin(t * 1.4) * 0.4);
+      for (const [tc, tr, rad] of [[6 + treeSway, 18.5, 6.2], [15 + treeSway, 19.5, 4.6], [108 - treeSway, 18.5, 6.2], [99 - treeSway, 19.5, 4.6]]) {
+        if (Math.hypot((c - tc) * 0.8, (r - tr) * 1.15) <= rad && r <= 22) {
+          const lit = r < tr - 1;
+          return { rgb: night ? (lit ? SMALTI.pineDeep : SMALTI.obsidian) : (lit ? SMALTI.teaMid : SMALTI.forestDark), gold: false };
+        }
+      }
+
+      if (r <= 22 && (c < 29 || c > 85)) {
+        const bHeight = ((c * 17) % 5) + 16;
+        if (r >= bHeight && (c % 4 !== 0)) {
+          if (night && tile.h2 > 0.78 && r > bHeight) return { rgb: SMALTI.windowAmber, gold: true };
+          return { rgb: night ? SMALTI.skylineNight : SMALTI.skylineWarm, gold: false };
+        }
+      }
+
+      return skyGroundColor(tile, night, t);
+    }
+
+    function evalSceneTile(tile, t, night) {
+      if (state.hero === "bangladesh") return evalBangladeshTile(tile, t, night);
+      if (state.hero === "dhaka") return evalDhakaTile(tile, t, night);
+      return evalHimalayasTile(tile, t, night);
+    }
+
+    function renderMosaicPass(ctx, t, modeIndex, alphaScale) {
+      if (alphaScale <= 0.01) return;
+      const isNightMode = modeIndex === 2;
+      const isStipple = modeIndex === 1;
+      const darkSite = state.mode === "dark";
+
+      if (isStipple) {
+        // Mode 1: High-contrast black-ink pointillist stippling on paper (silver-ink on dark)
+        ctx.save();
+        const dotInk = darkSite ? "#EBE9E2" : "#111111";
+        const accentInk = darkSite ? "#7BA4F7" : "#1442A6";
+        for (let i = 0; i < TESSERAE.length; i++) {
+          const tile = TESSERAE[i];
+          if (tile.edgeAlpha <= 0.02) continue;
+          const res = evalSceneTile(tile, t, darkSite);
+          const lum = (0.299 * res.rgb[0] + 0.587 * res.rgb[1] + 0.114 * res.rgb[2]) / 255;
+          let rawDensity = darkSite ? lum : (1 - lum);
+          let density = Math.pow(Math.max(0.08, Math.min(1, rawDensity)), 0.75);
+
+          if (mosaicState.pointerActive) {
+            const dist = Math.hypot(tile.cx - mosaicState.px, tile.cy - mosaicState.py);
+            if (dist < 130) density = Math.min(1, density + (1 - dist / 130) * 0.24);
+          }
+
+          let waveBoost = 0;
+          for (let k = 0; k < mosaicState.ripples.length; k++) {
+            const rp = mosaicState.ripples[k];
+            const band = Math.abs(Math.hypot(tile.cx - rp.x, tile.cy - rp.y) - rp.age * 220);
+            if (band < 24) waveBoost += (1 - band / 24) * (1 - rp.age / 1.6);
+          }
+
+          const radius = Math.max(0.95, Math.min(CELL_W * 0.45, density * CELL_W * 0.44 + waveBoost * 1.4));
+          const isAccent = res.isBlueEaster || res.rgb === SMALTI.vermilion || res.rgb === SMALTI.cobalt;
+          ctx.globalAlpha = alphaScale * tile.edgeAlpha * (0.42 + density * 0.58);
+          ctx.fillStyle = isAccent ? accentInk : dotInk;
+          ctx.beginPath();
+          ctx.arc(tile.cx, tile.cy, radius, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+        return;
+      }
+
+      // Mode 0 (Byzantine Gold Ground) & Mode 2 (Cobalt Lapis Stained-Glass Night)
+      ctx.save();
+      ctx.fillStyle = isNightMode ? "#0B1120" : "#1D1913";
+      for (let i = 0; i < TESSERAE.length; i++) {
+        const tile = TESSERAE[i];
+        if (tile.edgeAlpha <= 0.02) continue;
+        ctx.globalAlpha = alphaScale * tile.edgeAlpha * 0.94;
+        ctx.fillRect(tile.c * CELL_W - 0.3, tile.r * CELL_H - 0.3, CELL_W + 0.6, CELL_H + 0.6);
+      }
+
+      for (let i = 0; i < TESSERAE.length; i++) {
+        const tile = TESSERAE[i];
+        if (tile.edgeAlpha <= 0.02) continue;
+        const res = evalSceneTile(tile, t, isNightMode);
+
+        let lightDelta = tile.toneVar * (res.gold ? 1.15 : 0.72);
+        if (res.gold) {
+          const shimmer = Math.sin(t * tile.glintRate + tile.glintPhase);
+          if (shimmer > 0.76) lightDelta += (shimmer - 0.76) * 145;
+        }
+        if (mosaicState.easterSpark > 0) {
+          lightDelta += Math.sin(t * 14 + tile.c * 0.35 + tile.r * 0.4) * 52 * mosaicState.easterSpark;
+        }
+
+        let offsetY = 0;
+        if (mosaicState.pointerActive) {
+          const dx = tile.cx - mosaicState.px;
+          const dy = tile.cy - mosaicState.py;
+          const dist = Math.hypot(dx, dy);
+          if (dist < 130) {
+            const falloff = 1 - dist / 130;
+            const dot = (dx * tile.nx + dy * tile.ny) / (dist + 1);
+            lightDelta += Math.max(0, dot + 0.55) * falloff * falloff * (res.gold ? 72 : 38);
+            offsetY -= falloff * 0.7;
+          }
+        }
+
+        for (let k = 0; k < mosaicState.ripples.length; k++) {
+          const rp = mosaicState.ripples[k];
+          const band = Math.abs(Math.hypot(tile.cx - rp.x, tile.cy - rp.y) - rp.age * 220);
+          if (band < 24) {
+            const strength = (1 - band / 24) * (1 - rp.age / 1.6);
+            lightDelta += strength * 70;
+            offsetY -= strength * 1.4;
+          }
+        }
+
+        ctx.globalAlpha = alphaScale * tile.edgeAlpha;
+        ctx.fillStyle = shadeRgb(res.rgb, lightDelta);
+        ctx.fillRect(tile.x, tile.y + offsetY, tile.w, tile.h);
+
+        ctx.globalAlpha = alphaScale * tile.edgeAlpha * (res.gold ? 0.34 : 0.16);
+        ctx.fillStyle = "#FFFFFF";
+        ctx.fillRect(tile.x, tile.y + offsetY, tile.w, 1.05);
+        ctx.fillRect(tile.x, tile.y + offsetY, 1.0, tile.h);
+
+        ctx.globalAlpha = alphaScale * tile.edgeAlpha * 0.24;
+        ctx.fillStyle = "#000000";
+        ctx.fillRect(tile.x, tile.y + offsetY + tile.h - 1.0, tile.w, 1.0);
+      }
+      ctx.restore();
+    }
+
+    function drawMosaicFrame(t) {
+      const canvas = $("#heroCanvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const dpr = 2;
+      if (canvas.width !== MOSAIC_W * dpr || canvas.height !== MOSAIC_H * dpr) {
+        canvas.width = MOSAIC_W * dpr;
+        canvas.height = MOSAIC_H * dpr;
+      }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, MOSAIC_W, MOSAIC_H);
+
+      for (let i = mosaicState.ripples.length - 1; i >= 0; i--) {
+        mosaicState.ripples[i].age += 0.018;
+        if (mosaicState.ripples[i].age > 1.6) mosaicState.ripples.splice(i, 1);
+      }
+      if (mosaicState.easterSpark > 0) mosaicState.easterSpark = Math.max(0, mosaicState.easterSpark - 0.014);
+      if (mosaicState.blend < 1) mosaicState.blend = Math.min(1, mosaicState.blend + 0.065);
+
+      if (mosaicState.blend < 1) {
+        renderMosaicPass(ctx, t, mosaicState.prevMode, 1 - mosaicState.blend);
+        renderMosaicPass(ctx, t, mosaicState.renderMode, mosaicState.blend);
+      } else {
+        renderMosaicPass(ctx, t, mosaicState.renderMode, 1);
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function setMosaicRenderMode(nextMode) {
+      if (nextMode === mosaicState.renderMode) return;
+      mosaicState.prevMode = mosaicState.renderMode;
+      mosaicState.renderMode = nextMode;
+      mosaicState.blend = mosaicState.reducedMotion ? 1 : 0;
+      drawMosaicFrame(mosaicState.t);
+    }
+
+    let easterToastTimer = null;
+    function showEasterToast(msg) {
+      const el = $("#easterToast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(easterToastTimer);
+      easterToastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    /* =========================================================================
+       SITE LIGHT / DARK MODE & SOUND CONTROLS
+       ========================================================================= */
+    function applySiteMode() {
+      document.documentElement.dataset.mode = state.mode;
+      localStorage.setItem("pf_site_mode", state.mode);
+      const isDark = state.mode === "dark";
+      const icon = $("#modeToggleIcon");
+      if (icon) {
+        icon.innerHTML = isDark
+          ? `<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/><path d="M19 3v4"/><path d="M21 5h-4"/>`
+          : `<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>`;
+      }
+      setMosaicRenderMode(isDark ? 2 : 0);
+    }
+
+    function applyHeroScene() {
+      const validIds = HERO_SCENES.map((s) => s.id);
+      if (!validIds.includes(state.hero)) state.hero = "himalayas";
+      const scene = HERO_SCENES.find((s) => s.id === state.hero) || HERO_SCENES[0];
+      document.documentElement.dataset.hero = scene.id;
+      localStorage.setItem("pf_hero_v2", scene.id);
+
+      $$("[data-hero-btn]").forEach((btn) => {
+        const isActive = btn.dataset.heroBtn === scene.id;
+        btn.classList.toggle("active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+      const dots = $("#heroDots");
+      if (dots) dots.style.setProperty("--i", String(HERO_SCENES.indexOf(scene)));
+      $("#heroCanvas").setAttribute("aria-label", scene.aria);
+      drawMosaicFrame(mosaicState.t);
+    }
+
+    function initHeroAndControls() {
+      $("#modeToggleBtn").addEventListener("click", () => {
+        state.mode = state.mode === "dark" ? "light" : "dark";
+        applySiteMode();
+        soundEngine.play(0.7, 0.3, 1.0, "whisper");
+      });
+
+      $("#soundToggleBtn").addEventListener("click", () => {
+        soundEngine.enabled = !soundEngine.enabled;
+        const btn = $("#soundToggleBtn");
+        btn.classList.toggle("active", soundEngine.enabled);
+        btn.setAttribute("aria-pressed", String(soundEngine.enabled));
+        $("#soundToggleIcon").innerHTML = soundEngine.enabled
+          ? `<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>`
+          : `<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/>`;
+        if (soundEngine.enabled) soundEngine.play(0.55, 0.5, 1.0, "tile");
+      });
+
+      // Whisper sound on interactive links/buttons
+      document.addEventListener("pointerenter", (e) => {
+        if (e.target && e.target.closest && e.target.closest("[data-sound='whisper']")) {
+          soundEngine.play(0.45, 0.5, 0.7, "whisper");
+        }
+      }, true);
+
+      $$("[data-hero-btn]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.hero = btn.dataset.heroBtn;
+          applyHeroScene();
+          soundEngine.play(0.6, 0.4, 0.9, "tile");
+        });
+      });
+
+      const canvas = $("#heroCanvas");
+      const toLogical = (e) => {
+        const rect = canvas.getBoundingClientRect();
+        return {
+          x: ((e.clientX - rect.left) / rect.width) * MOSAIC_W,
+          y: ((e.clientY - rect.top) / rect.height) * MOSAIC_H,
+          nx: (e.clientX - rect.left) / rect.width,
+          ny: (e.clientY - rect.top) / rect.height,
+        };
+      };
+
+      canvas.addEventListener("pointermove", (e) => {
+        const pt = toLogical(e);
+        mosaicState.px = pt.x;
+        mosaicState.py = pt.y;
+        mosaicState.pointerActive = true;
+      });
+
+      canvas.addEventListener("pointerleave", () => {
+        mosaicState.pointerActive = false;
+      });
+
+      canvas.addEventListener("pointerdown", (e) => {
+        const pt = toLogical(e);
+        mosaicState.px = pt.x;
+        mosaicState.py = pt.y;
+        mosaicState.pointerActive = true;
+        mosaicState.ripples.push({ x: pt.x, y: pt.y, age: 0 });
+
+        // Check hidden single blue tile Easter egg (col 46, row 8) in Gold mode!
+        const col = Math.floor(pt.x / CELL_W);
+        const row = Math.floor(pt.y / CELL_H);
+        if (mosaicState.renderMode === 0 && Math.abs(col - BLUE_TILE_COL) <= 1 && Math.abs(row - BLUE_TILE_ROW) <= 1) {
+          mosaicState.easterSpark = 1.0;
+          soundEngine.play(0.85, 0.2, 1.4, "tile");
+          showEasterToast("You found the single lapis tile.");
+          return;
+        }
+
+        // Click anywhere else crossfades: Gold Mosaic -> Ink Stipple -> Cobalt Stained Night (just like dutilh.net!)
+        const nextMode = (mosaicState.renderMode + 1) % 3;
+        setMosaicRenderMode(nextMode);
+        soundEngine.play(pt.nx, pt.ny, 1.0, "tile");
+      });
+
+      document.addEventListener("keydown", (e) => {
+        const tag = document.activeElement?.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || e.metaKey || e.ctrlKey || e.altKey) return;
+        if (e.key === "1") { state.hero = "himalayas"; applyHeroScene(); }
+        if (e.key === "2") { state.hero = "bangladesh"; applyHeroScene(); }
+        if (e.key === "3") { state.hero = "dhaka"; applyHeroScene(); }
+        if (e.key.toLowerCase() === "d") {
+          state.mode = state.mode === "dark" ? "light" : "dark";
+          applySiteMode();
+        }
+        if (e.key === "Escape") {
+          closeLightbox();
+          closeReader();
+        }
+      });
+
+      applySiteMode();
+      applyHeroScene();
+
+      const tick = (ts) => {
+        if (!mosaicState.lastTs) mosaicState.lastTs = ts;
+        const dt = Math.min((ts - mosaicState.lastTs) / 1000, 0.05);
+        mosaicState.lastTs = ts;
+        if (!document.hidden && state.route === "home") {
+          mosaicState.t += dt;
+          drawMosaicFrame(mosaicState.t);
+        }
+        if (!mosaicState.reducedMotion) requestAnimationFrame(tick);
+      };
+
+      if (mosaicState.reducedMotion) drawMosaicFrame(0);
+      else requestAnimationFrame(tick);
+    }
+
+    /* =========================================================================
+       FLOATING INTERACTIVE BIO POPOVERS (dutilh.net cursor-help detail cards)
+       ========================================================================= */
+    function initPopovers() {
+      const card = $("#hoverCard");
+      const show = (el) => {
+        const data = POPOVER_DATA[el.dataset.popover];
+        if (!data) return;
+        $("#hcKicker").textContent = data.kicker;
+        $("#hcTitle").textContent = data.title;
+        $("#hcBody").textContent = data.body;
+        $("#hcMeta").innerHTML = `<span>${data.left}</span><span>${data.right}</span>`;
+
+        const rect = el.getBoundingClientRect();
+        card.classList.add("visible");
+        card.setAttribute("aria-hidden", "false");
+        const cw = card.offsetWidth;
+        const ch = card.offsetHeight;
+        let left = rect.left + rect.width * 0.5 - cw * 0.5;
+        left = Math.max(14, Math.min(window.innerWidth - cw - 14, left));
+        let top = rect.top - ch - 10;
+        if (top < 12) top = rect.bottom + 10;
+        card.style.left = `${left}px`;
+        card.style.top = `${top}px`;
+      };
+
+      const hide = () => {
+        card.classList.remove("visible");
+        card.setAttribute("aria-hidden", "true");
+      };
+
+      $$("[data-popover]").forEach((el) => {
+        el.addEventListener("pointerenter", () => show(el));
+        el.addEventListener("pointerleave", hide);
+        el.addEventListener("focus", () => show(el));
+        el.addEventListener("blur", hide);
+      });
+      window.addEventListener("scroll", hide, { passive: true });
+    }
+
+    /* =========================================================================
+       AGENT MODE: hand this site to an AI via /llms.txt
+       ========================================================================= */
+    function setAgentPanelOpen(open) {
+      const btn = $("#agentToggleBtn");
+      const panel = $("#agentPanel");
+      if (!btn || !panel) return;
+      panel.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      btn.classList.toggle("active", open);
+      if (!open) $("#agentStatus").textContent = "";
+    }
+
+    async function copyLlmsText() {
+      const status = $("#agentStatus");
+      status.textContent = "fetching…";
+      try {
+        const res = await fetch(AGENT_CONFIG.llmsPath, { cache: "no-cache" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        await navigator.clipboard.writeText(text);
+        status.textContent = "copied, paste it into your AI";
+        soundEngine.play(0.55, 0.5, 1.0, "tile");
+      } catch (err) {
+        console.error("Agent mode: could not copy llms.txt", err);
+        status.textContent = "couldn't copy, open the file instead →";
+      }
+    }
+
+    function initAgentPanel() {
+      const btn = $("#agentToggleBtn");
+      const panel = $("#agentPanel");
+      if (!btn || !panel) return;
+
+      const prompt = `Read ${AGENT_CONFIG.siteUrl}/llms.txt and tell me about Labib Imam Chowdhury: his ML work, research, and what he's looking for.`;
+      $("#agentAskClaude").href = AGENT_CONFIG.askClaudeBase + encodeURIComponent(prompt);
+      $("#agentAskChatGPT").href = AGENT_CONFIG.askChatGPTBase + encodeURIComponent(prompt);
+
+      btn.addEventListener("click", () => setAgentPanelOpen(panel.hidden));
+      $("#agentCopyBtn").addEventListener("click", copyLlmsText);
+
+      document.addEventListener("click", (e) => {
+        if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) setAgentPanelOpen(false);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !panel.hidden) {
+          setAgentPanelOpen(false);
+          btn.focus();
+        }
+      });
+    }
+
+    /* =========================================================================
+       ROUTING
+       ========================================================================= */
+    function navigate(route) {
+      const valid = ["home", "research", "photography"];
+      const target = valid.includes(route) ? route : "home";
+      state.route = target;
+
+      $$(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${target}`));
+      $$(".side-nav-link").forEach((a) => a.classList.toggle("active", a.dataset.route === target));
+      document.body.classList.toggle("is-home", target === "home");
+
+      if (location.hash !== `#${target}`) {
+        history.replaceState(null, "", `#${target}`);
+      }
+      window.scrollTo({ top: 0, behavior: "instant" });
+      if (target === "home") drawMosaicFrame(mosaicState.t);
+    }
+
+    function initRouting() {
+      document.addEventListener("click", (e) => {
+        const link = e.target.closest("[data-route]");
+        if (!link) return;
+        e.preventDefault();
+        navigate(link.dataset.route);
+      });
+      window.addEventListener("hashchange", () => navigate(location.hash.replace("#", "") || "home"));
+      navigate(location.hash.replace("#", "") || "home");
+    }
+
+    /* =========================================================================
+       RESEARCH RENDERER
+       ========================================================================= */
+    function renderResearch() {
+      const container = $("#researchList");
+      container.innerHTML = RESEARCH_PAPERS.map(
+        (p) => `
+        <div class="data-row-static">
+          <div>
+            <h3 class="data-title">
+              <a href="${p.paperUrl}" target="_blank" rel="noopener">${p.title}</a>
+            </h3>
+            <p class="data-desc">${p.summary}</p>
+            <div class="row-actions">
+              <a href="${p.paperUrl}" target="_blank" rel="noopener">Paper ↗</a>
+              ${p.codeUrl ? `<a href="${p.codeUrl}" target="_blank" rel="noopener">Code ↗</a>` : ""}
+              <button class="row-detail-btn" data-paper="${p.id}">Notes →</button>
+            </div>
+          </div>
+          <div class="data-metric">
+            <span class="data-metric-val">${p.year}</span>
+            <span class="data-metric-unit">${p.venue}</span>
+          </div>
+        </div>`
+      ).join("");
+
+      container.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-paper]");
+        if (!btn) return;
+        const paper = RESEARCH_PAPERS.find((x) => x.id === btn.dataset.paper);
+        if (paper) openReader(paper);
+      });
+    }
+
+    /* =========================================================================
+       PHOTOGRAPHY GALLERY, POLAROID / DARKROOM STRIP & LIVE FLICKR LOADER
+       ========================================================================= */
+    function getSortedPhotos() {
+      const list = [...state.activePhotos];
+      if (state.photoSort === "color") list.sort((a, b) => (a.hue ?? 180) - (b.hue ?? 180));
+      return list;
+    }
+
+    function renderHomeStrip() {
+      const strip = $("#homePhotoStrip");
+      const tilts = ["-2.1deg", "1.4deg", "-1.1deg", "2.2deg", "-1.6deg"];
+      const sourceList = state.flickrPhotos && state.flickrPhotos.length
+        ? state.flickrPhotos.slice(0, 5)
+        : DEMO_PHOTOS.slice(0, 5);
+
+      strip.innerHTML = sourceList
+        .map(
+          (p, i) => `
+          <button class="strip-card" style="--rot:${tilts[i % tilts.length]}" data-strip-idx="${i}" data-sound="whisper">
+            <span class="clothespin" aria-hidden="true"></span>
+            <div class="strip-frame">
+              <img src="${p.url}" alt="${p.filename || p.location}" loading="lazy"
+                   onerror="handleImgError(this, '${p.fallbackUrl || ""}', '${(p.filename || p.location).replace(/'/g, "")}', '${p.color || "#F5F5F4"}')" />
+            </div>
+            <div class="strip-caption">${p.filename || p.location}</div>
+          </button>`
+        )
+        .join("");
+
+      strip.onclick = (e) => {
+        const btn = e.target.closest(".strip-card");
+        if (!btn) return;
+        openLightbox(Number(btn.dataset.stripIdx), sourceList);
+      };
+    }
+
+    function renderPhotoGrid() {
+      const photos = getSortedPhotos();
+      const grid = $("#photoGrid");
+      $("#photoCountStat").textContent = photos.length;
+      $("#photoSourceStat").textContent =
+        state.photoSource === "flickr" && state.flickrPhotos
+          ? `Live Flickr (${PHOTO_CONFIG.flickrUserId})`
+          : "Curated Sample Set";
+
+      $("#spectrumBar").classList.toggle("visible", state.photoSort === "color");
+
+      grid.innerHTML = photos
+        .map(
+          (p, idx) => `
+          <button class="photo-item" data-idx="${idx}">
+            <div class="photo-frame">
+              <img src="${p.url}" alt="${p.location || p.filename}" loading="lazy"
+                   onerror="handleImgError(this, '${p.fallbackUrl || ""}', '${(p.filename || "").replace(/'/g, "")}', '${p.color || "#F5F5F4"}')" />
+            </div>
+            <div class="photo-meta">
+              <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${p.filename}</span>
+              <span style="display:inline-flex; align-items:center; gap:6px; flex-shrink:0;">
+                <span>${p.location || ""}</span>
+                ${p.color ? `<span class="color-pip" style="background:${p.color}"></span>` : ""}
+              </span>
+            </div>
+          </button>`
+        )
+        .join("");
+
+      grid.onclick = (e) => {
+        const card = e.target.closest(".photo-item");
+        if (!card) return;
+        openLightbox(Number(card.dataset.idx), photos);
+      };
+    }
+
+    function loadFlickrFeed({ silent = false } = {}) {
+      const statusBox = $("#flickrStatus");
+      const statusText = $("#flickrStatusText");
+      if (!silent) statusBox.classList.add("visible");
+
+      if (state.flickrPhotos && state.flickrPhotos.length) {
+        state.activePhotos = [...state.flickrPhotos];
+        statusBox.classList.remove("visible");
+        renderHomeStrip();
+        renderPhotoGrid();
+        return;
+      }
+
+      if (!silent) statusText.textContent = `Fetching photostream from Flickr (${PHOTO_CONFIG.flickrUserId})...`;
+
+      let settled = false;
+      const timer = setTimeout(() => {
+        if (settled) return;
+        settled = true;
+        if (!silent) statusText.textContent = "Flickr feed timed out. Showing curated sample set.";
+        state.activePhotos = [...DEMO_PHOTOS];
+        renderHomeStrip();
+        renderPhotoGrid();
+      }, 6500);
+
+      window.__onFlickrFeed = (data) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        if (!data || !Array.isArray(data.items) || !data.items.length) {
+          if (!silent) statusText.textContent = "No public photos returned from Flickr feed.";
+          return;
+        }
+        const parsed = data.items.map((item, idx) => {
+          const thumbUrl = item.media?.m || "";
+          const largeUrl = thumbUrl ? thumbUrl.replace("_m.jpg", "_b.jpg") : "";
+          const taken = item.date_taken ? item.date_taken.slice(0, 10) : "Flickr";
+          const hue = (idx * 37) % 360;
+          return {
+            id: `flickr-${idx}`,
+            filename: (item.title && item.title.trim()) || `flickr_${idx + 1}.jpg`,
+            location: taken,
+            camera: "Flickr Photostream",
+            url: largeUrl,
+            fallbackUrl: thumbUrl,
+            sourceLink: item.link,
+            hue,
+            color: `hsl(${hue}, 28%, 55%)`,
+          };
+        });
+        state.flickrPhotos = parsed;
+        if (state.photoSource === "flickr") state.activePhotos = [...parsed];
+        statusBox.classList.remove("visible");
+        renderHomeStrip();
+        renderPhotoGrid();
+      };
+
+      const old = $("#flickrJsonpScript");
+      if (old) old.remove();
+      const script = document.createElement("script");
+      script.id = "flickrJsonpScript";
+      script.src = `https://www.flickr.com/services/feeds/photos_public.gne?id=${encodeURIComponent(PHOTO_CONFIG.flickrUserId)}&format=json&jsoncallback=__onFlickrFeed`;
+      script.onerror = () => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        if (!silent) statusText.textContent = "Could not reach Flickr directly. Showing sample set.";
+        state.activePhotos = [...DEMO_PHOTOS];
+        renderHomeStrip();
+        renderPhotoGrid();
+      };
+      document.body.appendChild(script);
+    }
+
+    function initPhotographyControls() {
+      $$("[data-sort]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.photoSort = btn.dataset.sort;
+          $$("[data-sort]").forEach((b) => b.classList.toggle("active", b.dataset.sort === state.photoSort));
+          renderPhotoGrid();
+        });
+      });
+
+      const setSource = (src) => {
+        state.photoSource = src;
+        $$("[data-source]").forEach((b) => b.classList.toggle("active", b.dataset.source === src));
+        if (src === "flickr") loadFlickrFeed({ silent: false });
+        else {
+          $("#flickrStatus").classList.remove("visible");
+          state.activePhotos = [...DEMO_PHOTOS];
+          renderPhotoGrid();
+        }
+      };
+
+      $$("[data-source]").forEach((btn) => btn.addEventListener("click", () => setSource(btn.dataset.source)));
+      $("#flickrRetryDemo").addEventListener("click", () => setSource("demo"));
+      renderHomeStrip();
+      renderPhotoGrid();
+      if (PHOTO_CONFIG.defaultSource === "flickr") loadFlickrFeed({ silent: true });
+    }
+
+    /* =========================================================================
+       LIGHTBOX & READER MODALS
+       ========================================================================= */
+    let currentLightboxList = DEMO_PHOTOS;
+
+    function openLightbox(index, list) {
+      currentLightboxList = list || getSortedPhotos();
+      state.lightboxIndex = index;
+      updateLightbox();
+      $("#lightboxModal").classList.add("open");
+    }
+
+    function updateLightbox() {
+      const p = currentLightboxList[state.lightboxIndex];
+      if (!p) return;
+      const img = $("#lightboxImg");
+      img.dataset.triedFallback = "0";
+      img.onerror = () => handleImgError(img, p.fallbackUrl || "", p.filename, p.color);
+      img.src = p.url;
+      img.alt = p.location || p.filename;
+      $("#lightboxTitle").textContent = p.filename;
+      $("#lightboxSub").textContent = [p.location, p.camera].filter(Boolean).join(" · ");
+      const link = $("#lbSourceLink");
+      if (p.sourceLink) {
+        link.href = p.sourceLink;
+        link.style.display = "inline-block";
+      } else {
+        link.style.display = "none";
+      }
+    }
+
+    function closeLightbox() { $("#lightboxModal").classList.remove("open"); }
+
+    function initLightbox() {
+      $("#lbClose").addEventListener("click", closeLightbox);
+      $("#lightboxModal").addEventListener("click", (e) => { if (e.target === $("#lightboxModal")) closeLightbox(); });
+      $("#lbPrev").addEventListener("click", () => {
+        state.lightboxIndex = (state.lightboxIndex - 1 + currentLightboxList.length) % currentLightboxList.length;
+        updateLightbox();
+      });
+      $("#lbNext").addEventListener("click", () => {
+        state.lightboxIndex = (state.lightboxIndex + 1) % currentLightboxList.length;
+        updateLightbox();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (!$("#lightboxModal").classList.contains("open")) return;
+        if (e.key === "ArrowLeft") $("#lbPrev").click();
+        if (e.key === "ArrowRight") $("#lbNext").click();
+      });
+    }
+
+    function openReader(paper) {
+      $("#readerTitle").textContent = paper.title;
+      $("#readerMetric").textContent = `${paper.venue} · ${paper.year}`;
+      $("#readerBody").innerHTML = paper.details.map((p) => `<p>${p}</p>`).join("");
+      $("#readerLinks").innerHTML = `
+        <a class="btn-editorial" href="${paper.paperUrl}" target="_blank" rel="noopener">Read paper ↗</a>
+        ${paper.codeUrl ? `<a class="btn-ghost" href="${paper.codeUrl}" target="_blank" rel="noopener">View code ↗</a>` : ""}
+      `;
+      $("#readerModal").classList.add("open");
+    }
+
+    function closeReader() { $("#readerModal").classList.remove("open"); }
+
+    function initReader() {
+      $("#readerClose").addEventListener("click", closeReader);
+      $("#readerModal").addEventListener("click", (e) => { if (e.target === $("#readerModal")) closeReader(); });
+    }
+
+    /* =========================================================================
+       BOOT
+       ========================================================================= */
+    initHeroAndControls();
+    initAgentPanel();
+    initPopovers();
+    initRouting();
+    renderResearch();
+    initPhotographyControls();
+    initLightbox();
+    initReader();
+  </script>
 </body>
-</html> 
+</html>

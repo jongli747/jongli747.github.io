@@ -1,3 +1,11 @@
+# labibchowdhury.dev
 
+Personal site of Labib Imam Chowdhury — machine learning engineer and wildlife photographer.
 
-the site template is stolen from [ Steven Platt ](https://github.com/stevenplatt?tab=repositories)
+A single static page (`index.html`): vanilla HTML, CSS and JS, no build step. Served by GitHub Pages from `master` at the domain in `CNAME`.
+
+Preview locally:
+
+```bash
+python3 -m http.server 8000
+```

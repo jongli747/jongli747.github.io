@@ -1,0 +1,69 @@
+# Labib Imam Chowdhury
+
+> Machine learning engineer and researcher based in Dhaka, Bangladesh (UTC+6). 8+ years building production ML and NLP systems, mostly for languages that don't have enough data. Co-founder and Director of Engineering at Intelligent Lab. Previously Blackbird.AI (New York) and Giga Tech (Dhaka). 7 peer-reviewed publications. Wildlife photographer on the side.
+
+This file is a plain-text version of https://labibchowdhury.dev for AI assistants and other tools. The website renders much of this with JavaScript; everything important is repeated here.
+
+## Status
+
+- Open to senior and staff machine learning roles (Dhaka, remote, or relocation), research collaborations, and select consulting engagements.
+- Fastest contact: email labib.nsucse@gmail.com
+
+## Focus areas
+
+- Low-resource NLP and speech, especially Bangla: NER, sentiment analysis, lemmatization, ASR, code-switching
+- LLM inference: KV-cache behaviour and quantization
+- Production ML: multi-agent systems, LLM-based risk scoring, narrative intelligence, data pipelines at scale
+- Applied ML for finance: credit scoring, eKYC, fraud detection
+
+## Experience
+
+- **Intelligent Lab**, Co-founder & Director of Engineering (Mar 2026 to present, Singapore / remote). AI research and delivery consultancy; helps enterprises with their AI transformation (for banks and fintechs: credit scoring, fraud detection, eKYC), builds domain-specific LLMs, VLMs and agents, and helps startups validate their evals.
+  - Built and deployed an LLM agent on Azure for a garment sourcing company: it reads purchase-order changes from Outlook email, checks each one against the original order and sends confirmed updates to manufacturers. Live across 5-6 departments and 200-300 orders a week, with a daily digest of its decisions for human review.
+  - Leads the evaluation of a US clinical AI-scribe pipeline (speech to SOAP note to ICD-10 codes) as the client's main technical contact: physician-validated ground truth, per-stage accuracy metrics, and a benchmark against a competing product.
+  - Directed R&D on UniTalk, a real-time conversational avatar driven directly from a speech model's hidden states, answering from uploaded documents through retrieval and running live over WebRTC at about 25 fps. Now building an open full-duplex speech-to-speech model for tool calling over voice.
+  - Leads the engineering team of ML engineers, research scientists and interns: technical direction, code review standards, hiring and mentoring.
+- **Blackbird.AI**, Machine Learning Engineer (Oct 2023 to Mar 2026, New York, remote). Blackbird.AI detects narrative attacks (coordinated disinformation and bot campaigns) for brands and national security organizations.
+  - Built a multi-agent system (CrewAI + OpenRouter) that detects coordinated account networks across 5 social platforms, working from analyst-defined profile templates and deciding when to call the heavier risk-scoring pipelines.
+  - Designed a domain classification and risk-scoring system combining LLM content analysis, infrastructure fingerprinting (WHOIS, SSL, DNS) and shared-ownership detection, used in threat reports for enterprise and government clients.
+  - Built an MCP server (FastMCP) that lets threat-intelligence analysts work with the Databricks pipelines and warehouse through Claude.
+  - Multilingual spam and noise detection at 3M+ posts a week: chose a fastText classifier over an LLM for throughput and cost, served on a Databricks streaming pipeline.
+  - Developed a vision-language model for detecting propaganda and manipulated media for an enterprise client, cutting the false-positive rate on flagged content from 17% to 12%.
+  - Set up MLOps for the NLP classifiers (5 more languages, 40% shorter deployment cycles) and migrated 5 codebases to Databricks (Spark, Delta Lake, DLT), with batch jobs 3-5x faster.
+- **Giga Tech Limited**, Machine Learning Engineer (Apr 2022 to Aug 2023, Dhaka). Built Bangla NLP foundations (NER, sentiment analysis, lemmatization), producing benchmark datasets and papers at NAACL, ACM KDD, and EMNLP.
+- **Width.ai**, Computer Vision Consultant (Jan 2022 to Feb 2023, Richmond VA, remote). Detection, OCR, and custom production pipelines for US retail and document-intelligence clients.
+- **Sheba Technologies**, Software Engineer, AI/ML (Dec 2020 to Mar 2022, Dhaka). OCR, eKYC, and spoof detection in a consumer super-app.
+- **AIMS Lab, United International University**, Research Engineer (2020 to 2022, Dhaka). Deep speaker recognition, Bangla sign-language generalization, remote sensing.
+- **North South University**, Research Assistant (Jan 2019 to Dec 2019, Dhaka). Early deep-learning research on audio and vision under Dr. Nabeel Mohammed.
+
+## Publications
+
+- [BanNERD: A Benchmark Dataset and Context-Driven Approach for Bangla Named Entity Recognition](https://aclanthology.org/2025.findings-naacl.380/) (NAACL Findings, 2025): 85K-sentence Bangla NER dataset across 29 domains; BanNERCEM context ensemble reaches 81.85% macro F1 over 10 entity classes.
+- [SentiGOLD: A Large Bangla Gold Standard Multi-Domain Sentiment Analysis Dataset and its Evaluation](https://arxiv.org/abs/2306.06147v1) (ACM KDD, Applied Data Science Track, 2023): 70K linguist-annotated samples across 30 domains, 0.88 inter-annotator agreement.
+- [BanLemma: A Word Formation Dependent Rule and Dictionary Based Bangla Lemmatizer](https://aclanthology.org/2023.findings-emnlp.240/) (EMNLP Findings, 2023): 96.36% accuracy on linguist-annotated test data.
+- [Generalization of Bangla Sign Language Recognition Using Angular Loss Functions](https://ieeexplore.ieee.org/abstract/document/9646960) (IEEE Access, 2021): angular margin losses improve cross-dataset generalization.
+- [Curricular SincNet: Towards Robust Deep Speaker Recognition by Emphasizing Hard Samples in Latent Space](https://ieeexplore.ieee.org/abstract/document/9548296) (IEEE BIOSIG, 2021; [code](https://github.com/jongli747/Curricular-SincNet)): curriculum learning on hard samples, 4% lower error than baseline SincNet.
+- [Robust Deep Speaker Recognition: Learning Latent Representation with Joint Angular Margin Loss](https://www.mdpi.com/2076-3417/10/21/7522) (MDPI Applied Sciences, 2020; [code](https://github.com/jongli747/robust-dsr)).
+- [A Deep Gaussian Process for Forecasting Crop Yield and Time Series Analysis of Precipitation Based in Munshiganj, Bangladesh](https://ieeexplore.ieee.org/abstract/document/9323423) (IEEE IGARSS, 2020).
+
+## Skills
+
+- LLMs & AI agents: CrewAI, LangGraph, OpenRouter, Claude Code, Cursor, LLM evaluation & inference
+- ML & NLP: PyTorch, Hugging Face, fastText, OpenCV, scikit-learn, NumPy
+- MLOps & infra: Databricks, MLflow, DVC, Docker, AWS, GCP, Delta Lake, Spark
+- Languages & web: Python, C++, Go, JavaScript, TypeScript, FastAPI, BentoML, React, Next.js
+
+## Photography
+
+Birds and wildlife, mostly in the Sundarbans, Hail Haor, Lawachara, and Tanguar Haor.
+
+## Links
+
+- Website: https://labibchowdhury.dev
+- Email: labib.nsucse@gmail.com
+- Google Scholar: https://scholar.google.com/citations?user=wV_lM9wAAAAJ
+- GitHub: https://github.com/jongli747
+- LinkedIn: https://www.linkedin.com/in/labib-chowdhury-nsucse/
+- Flickr: https://www.flickr.com/photos/125744710@N08/
+- Instagram: https://www.instagram.com/through_labibs_lens/
+- X / Twitter: https://twitter.com/Labib747
